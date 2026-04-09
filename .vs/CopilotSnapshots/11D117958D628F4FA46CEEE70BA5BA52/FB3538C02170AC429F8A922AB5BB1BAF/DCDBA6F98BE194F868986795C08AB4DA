@@ -1,0 +1,36 @@
+﻿using System;
+using System.Data;
+using System.Windows.Forms;
+
+namespace LOGIN
+{
+    public partial class ReportsForm : Form
+    {
+        public ReportsForm()
+        {
+            InitializeComponent();
+        }
+
+        private void btnLoadByDay_Click(object sender, EventArgs e)
+        {
+            DateTime d = dtpDay.Value.Date;
+            var dt = DataProvider.ExecuteQuery("SELECT [Date], BillsCount, Revenue FROM dbo.vw_RevenueByDay WHERE [Date] = @d", new object[] { d });
+            dgvResults.DataSource = dt;
+        }
+
+        private void btnLoadByMonth_Click(object sender, EventArgs e)
+        {
+            int y = (int)numYear.Value;
+            int m = (int)numMonth.Value;
+            var dt = DataProvider.ExecuteQuery("SELECT [Year], [Month], BillsCount, Revenue FROM dbo.vw_RevenueByMonth WHERE [Year] = @y AND [Month] = @m", new object[] { y, m });
+            dgvResults.DataSource = dt;
+        }
+
+        private void ReportsForm_Load(object sender, EventArgs e)
+        {
+            dtpDay.Value = DateTime.Today;
+            numYear.Value = DateTime.Today.Year;
+            numMonth.Value = DateTime.Today.Month;
+        }
+    }
+}

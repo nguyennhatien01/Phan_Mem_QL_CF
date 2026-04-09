@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Lap_Trinh_Phan_Mem_Quan_Ly\\PHAN_MEM_COFEE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Lap_Trinh_Phan_Mem_Quan_Ly\\PHAN_MEM_COFEE\\LOGIN\\StatisticsManager.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LOGIN\\StatisticsManager.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Lap_Trinh_Phan_Mem_Quan_Ly\\PHAN_MEM_COFEE\\LOGIN\\Product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LOGIN\\Product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Lap_Trinh_Phan_Mem_Quan_Ly\\PHAN_MEM_COFEE\\LOGIN\\OrderStandalone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LOGIN\\OrderStandalone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Lap_Trinh_Phan_Mem_Quan_Ly\\PHAN_MEM_COFEE\\LOGIN\\OrderStandalone.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LOGIN\\OrderStandalone.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StatisticsManager.resx",
+              "DocumentMoniker": "D:\\Lap_Trinh_Phan_Mem_Quan_Ly\\PHAN_MEM_COFEE\\LOGIN\\StatisticsManager.resx",
+              "RelativeDocumentMoniker": "LOGIN\\StatisticsManager.resx",
+              "ToolTip": "D:\\Lap_Trinh_Phan_Mem_Quan_Ly\\PHAN_MEM_COFEE\\LOGIN\\StatisticsManager.resx",
+              "RelativeToolTip": "LOGIN\\StatisticsManager.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-04-01T14:30:52.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Lap_Trinh_Phan_Mem_Quan_Ly\\PHAN_MEM_COFEE\\LOGIN\\Product.cs",
+              "RelativeDocumentMoniker": "LOGIN\\Product.cs",
+              "ToolTip": "D:\\Lap_Trinh_Phan_Mem_Quan_Ly\\PHAN_MEM_COFEE\\LOGIN\\Product.cs",
+              "RelativeToolTip": "LOGIN\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T14:30:43.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderStandalone.cs",
+              "DocumentMoniker": "D:\\Lap_Trinh_Phan_Mem_Quan_Ly\\PHAN_MEM_COFEE\\LOGIN\\OrderStandalone.cs",
+              "RelativeDocumentMoniker": "LOGIN\\OrderStandalone.cs",
+              "ToolTip": "D:\\Lap_Trinh_Phan_Mem_Quan_Ly\\PHAN_MEM_COFEE\\LOGIN\\OrderStandalone.cs",
+              "RelativeToolTip": "LOGIN\\OrderStandalone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T14:30:41.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderStandalone.Designer.cs",
+              "DocumentMoniker": "D:\\Lap_Trinh_Phan_Mem_Quan_Ly\\PHAN_MEM_COFEE\\LOGIN\\OrderStandalone.Designer.cs",
+              "RelativeDocumentMoniker": "LOGIN\\OrderStandalone.Designer.cs",
+              "ToolTip": "D:\\Lap_Trinh_Phan_Mem_Quan_Ly\\PHAN_MEM_COFEE\\LOGIN\\OrderStandalone.Designer.cs",
+              "RelativeToolTip": "LOGIN\\OrderStandalone.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T14:30:39.917Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

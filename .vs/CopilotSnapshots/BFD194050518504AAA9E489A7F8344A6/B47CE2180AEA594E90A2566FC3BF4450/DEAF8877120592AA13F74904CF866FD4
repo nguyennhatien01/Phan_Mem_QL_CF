@@ -1,0 +1,181 @@
+﻿namespace LOGIN
+{
+    partial class OrderStandalone
+    {
+        private System.ComponentModel.IContainer components = null;
+        private System.Windows.Forms.FlowLayoutPanel panelFoods;
+        private System.Windows.Forms.ListView lsvBill;
+        private System.Windows.Forms.Button btnConfirm;
+        private System.Windows.Forms.Label lblTable;
+        private System.Windows.Forms.Label lblTotalOS;
+        private System.Windows.Forms.TextBox txtTotalOS;
+        private System.Windows.Forms.Label lblCashOS;
+        private System.Windows.Forms.TextBox txtCashOS;
+        private System.Windows.Forms.Label lblChangeOS;
+        private System.Windows.Forms.TextBox txtChangeOS;
+        private System.Windows.Forms.Button btnPayOS;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null)) components.Dispose();
+            base.Dispose(disposing);
+        }
+
+        private void InitializeComponent()
+        {
+            this.panelFoods = new System.Windows.Forms.FlowLayoutPanel();
+            this.lsvBill = new System.Windows.Forms.ListView();
+            this.btnConfirm = new System.Windows.Forms.Button();
+            this.lblTable = new System.Windows.Forms.Label();
+            this.lblTotalOS = new System.Windows.Forms.Label();
+            this.txtTotalOS = new System.Windows.Forms.TextBox();
+            this.lblCashOS = new System.Windows.Forms.Label();
+            this.txtCashOS = new System.Windows.Forms.TextBox();
+            this.lblChangeOS = new System.Windows.Forms.Label();
+            this.txtChangeOS = new System.Windows.Forms.TextBox();
+            this.btnPayOS = new System.Windows.Forms.Button();
+            this.SuspendLayout();
+            // 
+            // panelFoods
+            // 
+            this.panelFoods.AutoScroll = true;
+            this.panelFoods.BackColor = System.Drawing.Color.FromArgb(30,30,30);
+            this.panelFoods.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
+            this.panelFoods.Location = new System.Drawing.Point(10, 50);
+            this.panelFoods.Name = "panelFoods";
+            this.panelFoods.Size = new System.Drawing.Size(752, 697);
+            this.panelFoods.TabIndex = 1;
+            // 
+            // lsvBill
+            // 
+            this.lsvBill.BackColor = System.Drawing.Color.Black;
+            this.lsvBill.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
+            this.lsvBill.ForeColor = System.Drawing.Color.White;
+            this.lsvBill.FullRowSelect = true;
+            this.lsvBill.GridLines = true;
+            this.lsvBill.HideSelection = false;
+            this.lsvBill.Location = new System.Drawing.Point(768, 50);
+            this.lsvBill.Name = "lsvBill";
+            this.lsvBill.Size = new System.Drawing.Size(527, 576);
+            this.lsvBill.TabIndex = 2;
+            this.lsvBill.UseCompatibleStateImageBehavior = false;
+            this.lsvBill.View = System.Windows.Forms.View.Details;
+            // 
+            // btnConfirm
+            // 
+            this.btnConfirm.BackColor = System.Drawing.Color.SaddleBrown;
+            this.btnConfirm.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Bold);
+            this.btnConfirm.ForeColor = System.Drawing.Color.Linen;
+            this.btnConfirm.Location = new System.Drawing.Point(1040, 687);
+            this.btnConfirm.Name = "btnConfirm";
+            this.btnConfirm.Size = new System.Drawing.Size(255, 60);
+            this.btnConfirm.TabIndex = 3;
+            this.btnConfirm.Text = "XÁC NHẬN";
+            this.btnConfirm.UseVisualStyleBackColor = false;
+            this.btnConfirm.Click += new System.EventHandler(this.btnConfirm_Click);
+            // 
+            // lblTable
+            // 
+            this.lblTable.Font = new System.Drawing.Font("Times New Roman", 16F, System.Drawing.FontStyle.Bold);
+            this.lblTable.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.lblTable.Location = new System.Drawing.Point(10, 10);
+            this.lblTable.Name = "lblTable";
+            this.lblTable.Size = new System.Drawing.Size(400, 30);
+            this.lblTable.TabIndex = 0;
+            this.lblTable.Text = "ORDER";
+            // 
+            // lblTotalOS
+            // 
+            this.lblTotalOS.ForeColor = System.Drawing.Color.Linen;
+            this.lblTotalOS.Location = new System.Drawing.Point(768, 640);
+            this.lblTotalOS.Name = "lblTotalOS";
+            this.lblTotalOS.Size = new System.Drawing.Size(100, 25);
+            this.lblTotalOS.TabIndex = 4;
+            this.lblTotalOS.Text = "Tổng tiền:";
+            // 
+            // txtTotalOS
+            // 
+            this.txtTotalOS.Location = new System.Drawing.Point(880, 640);
+            this.txtTotalOS.Name = "txtTotalOS";
+            this.txtTotalOS.ReadOnly = true;
+            this.txtTotalOS.Size = new System.Drawing.Size(150, 22);
+            this.txtTotalOS.TabIndex = 5;
+            this.txtTotalOS.BackColor = System.Drawing.Color.FromArgb(30,30,30);
+            this.txtTotalOS.ForeColor = System.Drawing.Color.Linen;
+            this.txtTotalOS.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            // 
+            // lblCashOS
+            // 
+            this.lblCashOS.ForeColor = System.Drawing.Color.Linen;
+            this.lblCashOS.Location = new System.Drawing.Point(768, 670);
+            this.lblCashOS.Name = "lblCashOS";
+            this.lblCashOS.Size = new System.Drawing.Size(100, 25);
+            this.lblCashOS.TabIndex = 6;
+            this.lblCashOS.Text = "Khách đưa:";
+            // 
+            // txtCashOS
+            // 
+            this.txtCashOS.Location = new System.Drawing.Point(880, 670);
+            this.txtCashOS.Name = "txtCashOS";
+            this.txtCashOS.Size = new System.Drawing.Size(150, 22);
+            this.txtCashOS.TabIndex = 7;
+            this.txtCashOS.BackColor = System.Drawing.Color.FromArgb(30,30,30);
+            this.txtCashOS.ForeColor = System.Drawing.Color.Linen;
+            this.txtCashOS.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            // 
+            // lblChangeOS
+            // 
+            this.lblChangeOS.ForeColor = System.Drawing.Color.Linen;
+            this.lblChangeOS.Location = new System.Drawing.Point(768, 700);
+            this.lblChangeOS.Name = "lblChangeOS";
+            this.lblChangeOS.Size = new System.Drawing.Size(100, 25);
+            this.lblChangeOS.TabIndex = 8;
+            this.lblChangeOS.Text = "Tiền thối:";
+            // 
+            // txtChangeOS
+            // 
+            this.txtChangeOS.Location = new System.Drawing.Point(880, 700);
+            this.txtChangeOS.Name = "txtChangeOS";
+            this.txtChangeOS.ReadOnly = true;
+            this.txtChangeOS.Size = new System.Drawing.Size(150, 22);
+            this.txtChangeOS.TabIndex = 9;
+            this.txtChangeOS.BackColor = System.Drawing.Color.FromArgb(30,30,30);
+            this.txtChangeOS.ForeColor = System.Drawing.Color.Linen;
+            this.txtChangeOS.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            // 
+            // btnPayOS
+            // 
+            this.btnPayOS.BackColor = System.Drawing.Color.SaddleBrown;
+            this.btnPayOS.ForeColor = System.Drawing.Color.Linen;
+            this.btnPayOS.Location = new System.Drawing.Point(1040, 640);
+            this.btnPayOS.Name = "btnPayOS";
+            this.btnPayOS.Size = new System.Drawing.Size(255, 50);
+            this.btnPayOS.TabIndex = 10;
+            this.btnPayOS.Text = "TÍNH TIỀN";
+            this.btnPayOS.UseVisualStyleBackColor = false;
+            this.btnPayOS.Click += new System.EventHandler(this.btnPay_Click);
+            // 
+            // OrderStandalone
+            // 
+            this.BackColor = System.Drawing.Color.Black;
+            this.ClientSize = new System.Drawing.Size(1307, 759);
+            this.Controls.Add(this.lblTable);
+            this.Controls.Add(this.panelFoods);
+            this.Controls.Add(this.lsvBill);
+            this.Controls.Add(this.btnConfirm);
+            this.Controls.Add(this.lblTotalOS);
+            this.Controls.Add(this.txtTotalOS);
+            this.Controls.Add(this.lblCashOS);
+            this.Controls.Add(this.txtCashOS);
+            this.Controls.Add(this.lblChangeOS);
+            this.Controls.Add(this.txtChangeOS);
+            this.Controls.Add(this.btnPayOS);
+            this.Name = "OrderStandalone";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            this.Text = "Order";
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
+        }
+    }
+}

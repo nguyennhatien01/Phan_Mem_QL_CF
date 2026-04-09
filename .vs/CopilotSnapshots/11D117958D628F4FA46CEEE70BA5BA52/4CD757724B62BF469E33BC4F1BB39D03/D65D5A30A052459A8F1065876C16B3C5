@@ -1,0 +1,136 @@
+﻿namespace LOGIN
+{
+    partial class ReportsForm
+    {
+        private System.ComponentModel.IContainer components = null;
+        private System.Windows.Forms.DateTimePicker dtpDay;
+        private System.Windows.Forms.Button btnLoadByDay;
+        private System.Windows.Forms.NumericUpDown numYear;
+        private System.Windows.Forms.NumericUpDown numMonth;
+        private System.Windows.Forms.Button btnLoadByMonth;
+        private System.Windows.Forms.DataGridView dgvResults;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null)) components.Dispose();
+            base.Dispose(disposing);
+        }
+
+        private void InitializeComponent()
+        {
+            this.dtpDay = new System.Windows.Forms.DateTimePicker();
+            this.btnLoadByDay = new System.Windows.Forms.Button();
+            this.numYear = new System.Windows.Forms.NumericUpDown();
+            this.numMonth = new System.Windows.Forms.NumericUpDown();
+            this.btnLoadByMonth = new System.Windows.Forms.Button();
+            this.dgvResults = new System.Windows.Forms.DataGridView();
+            ((System.ComponentModel.ISupportInitialize)(this.numYear)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.numMonth)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvResults)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // dtpDay
+            // 
+            this.dtpDay.Location = new System.Drawing.Point(12, 12);
+            this.dtpDay.Name = "dtpDay";
+            this.dtpDay.Size = new System.Drawing.Size(200, 22);
+            this.dtpDay.TabIndex = 0;
+            // 
+            // btnLoadByDay
+            // 
+            this.btnLoadByDay.Location = new System.Drawing.Point(220, 12);
+            this.btnLoadByDay.Name = "btnLoadByDay";
+            this.btnLoadByDay.Size = new System.Drawing.Size(120, 25);
+            this.btnLoadByDay.TabIndex = 1;
+            this.btnLoadByDay.Text = "Tải theo ngày";
+            this.btnLoadByDay.UseVisualStyleBackColor = true;
+            this.btnLoadByDay.Click += new System.EventHandler(this.btnLoadByDay_Click);
+            // 
+            // numYear
+            // 
+            this.numYear.Location = new System.Drawing.Point(12, 46);
+            this.numYear.Maximum = new decimal(new int[] {
+            3000,
+            0,
+            0,
+            0});
+            this.numYear.Minimum = new decimal(new int[] {
+            2000,
+            0,
+            0,
+            0});
+            this.numYear.Name = "numYear";
+            this.numYear.Size = new System.Drawing.Size(80, 22);
+            this.numYear.TabIndex = 2;
+            this.numYear.Value = new decimal(new int[] {
+            2000,
+            0,
+            0,
+            0});
+            // 
+            // numMonth
+            // 
+            this.numMonth.Location = new System.Drawing.Point(100, 46);
+            this.numMonth.Maximum = new decimal(new int[] {
+            12,
+            0,
+            0,
+            0});
+            this.numMonth.Minimum = new decimal(new int[] {
+            1,
+            0,
+            0,
+            0});
+            this.numMonth.Name = "numMonth";
+            this.numMonth.Size = new System.Drawing.Size(80, 22);
+            this.numMonth.TabIndex = 3;
+            this.numMonth.Value = new decimal(new int[] {
+            1,
+            0,
+            0,
+            0});
+            // 
+            // btnLoadByMonth
+            // 
+            this.btnLoadByMonth.Location = new System.Drawing.Point(190, 46);
+            this.btnLoadByMonth.Name = "btnLoadByMonth";
+            this.btnLoadByMonth.Size = new System.Drawing.Size(150, 25);
+            this.btnLoadByMonth.TabIndex = 4;
+            this.btnLoadByMonth.Text = "Tải theo tháng";
+            this.btnLoadByMonth.UseVisualStyleBackColor = true;
+            this.btnLoadByMonth.Click += new System.EventHandler(this.btnLoadByMonth_Click);
+            // 
+            // dgvResults
+            // 
+            this.dgvResults.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.dgvResults.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvResults.Location = new System.Drawing.Point(12, 80);
+            this.dgvResults.Name = "dgvResults";
+            this.dgvResults.RowHeadersWidth = 51;
+            this.dgvResults.RowTemplate.Height = 24;
+            this.dgvResults.Size = new System.Drawing.Size(760, 316);
+            this.dgvResults.TabIndex = 5;
+            // 
+            // ReportsForm
+            // 
+            this.ClientSize = new System.Drawing.Size(784, 407);
+            this.Controls.Add(this.dgvResults);
+            this.Controls.Add(this.btnLoadByMonth);
+            this.Controls.Add(this.numMonth);
+            this.Controls.Add(this.numYear);
+            this.Controls.Add(this.btnLoadByDay);
+            this.Controls.Add(this.dtpDay);
+            this.Name = "ReportsForm";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            this.Text = "Báo cáo doanh thu";
+            this.Load += new System.EventHandler(this.ReportsForm_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.numYear)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.numMonth)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvResults)).EndInit();
+            this.ResumeLayout(false);
+
+        }
+    }
+}

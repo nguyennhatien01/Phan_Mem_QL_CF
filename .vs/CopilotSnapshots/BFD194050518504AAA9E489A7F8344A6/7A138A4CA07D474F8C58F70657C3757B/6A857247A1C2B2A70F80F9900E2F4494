@@ -1,0 +1,162 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Drawing;
+using System.Linq;
+using System.Windows.Forms;
+using LOGIN.UI;
+
+namespace LOGIN
+{
+    public partial class Order : Form
+    {
+        List<Food> menu;
+        Dictionary<string, BillItem> currentBill
+            = new Dictionary<string, BillItem>();
+
+        public List<BillItem> ResultBill { get; private set; }
+
+        public Order(string tableName, List<Food> foods, List<BillItem> oldBill = null)
+        {
+            InitializeComponent();
+
+            // Apply shared theme so Order dialog matches Manager styling
+            try
+            {
+                Theme.ApplyForm(this);
+                try { Theme.StyleFlowPanel(panelFoods); } catch { }
+                try { Theme.StyleButton(btnConfirm, UI.ButtonStyle.Primary); } catch { }
+                try { Theme.StyleButton(btnPayOld, UI.ButtonStyle.Success); } catch { }
+                try
+                {
+                    lsvBill.BackColor = UI.Theme.Card;
+                    lsvBill.ForeColor = UI.Theme.Text;
+                    lsvBill.GridLines = true;
+                    lsvBill.Font = UI.Theme.DefaultFont;
+                }
+                catch { }
+            }
+            catch { }
+
+            lblTable.Text = "Bàn: " + tableName;
+            menu = foods ?? new List<Food>();
+
+            SetupListView();
+            LoadFoods();
+
+            if (oldBill != null)
+            {
+                foreach (var item in oldBill)
+                    if (item != null && !string.IsNullOrEmpty(item.FoodName))
+                        currentBill[item.FoodName] = item;
+
+                ShowBill();
+            }
+        }
+
+        void SetupListView()
+        {
+            lsvBill.Columns.Add("Món", 120);
+            lsvBill.Columns.Add("SL", 40);
+            lsvBill.Columns.Add("Giá", 70);
+            lsvBill.Columns.Add("Tổng", 80);
+        }
+
+        void LoadFoods()
+        {
+            foreach (var food in menu)
+            {
+                var f = food; // capture local copy to avoid any closure surprises
+                Button btn = new Button()
+                {
+                    Width = 150,
+                    Height = 60,
+                    Text = f.Name + "\n" + f.Price.ToString("N0") + "đ",
+                    BackColor = Color.Black,
+                    ForeColor = Color.Lime,
+                    FlatStyle = FlatStyle.Flat,
+                    Tag = f
+                };
+
+                btn.Click += (s, e) => AddFood(f);
+                panelFoods.Controls.Add(btn);
+            }
+        }
+
+        void AddFood(Food food)
+        {
+            if (currentBill.ContainsKey(food.Name))
+                currentBill[food.Name].Quantity++;
+            else
+                currentBill[food.Name] = new BillItem
+                {
+                    FoodName = food.Name,
+                    Quantity = 1,
+                    Price = food.Price
+                };
+
+            ShowBill();
+        }
+
+        void ShowBill()
+        {
+            lsvBill.Items.Clear();
+
+            foreach (var item in currentBill.Values)
+            {
+                ListViewItem lv = new ListViewItem(item.FoodName);
+                lv.SubItems.Add(item.Quantity.ToString());
+                lv.SubItems.Add(item.Price.ToString("N0"));
+                lv.SubItems.Add(item.Total.ToString("N0"));
+
+                lsvBill.Items.Add(lv);
+            }
+            // keep original controls but rename to avoid Designer duplicate issues
+            try { txtTotalOld.Text = GetTotal().ToString("N0"); } catch { }
+        }
+
+        private void btnConfirm_Click(object asender, EventArgs e)
+        {
+            // Return clones to avoid exposing internal references
+            ResultBill = currentBill.Values
+                .Select(i => new BillItem { FoodName = i.FoodName, Quantity = i.Quantity, Price = i.Price })
+                .ToList();
+
+            this.DialogResult = DialogResult.OK;
+            this.Close();
+        }
+        decimal GetTotal()
+        {
+            decimal total = 0;
+
+            foreach (var item in currentBill.Values)
+            {
+                total += item.Total;
+            }
+
+            return total;
+        }
+        private void btnPay_Click(object sender, EventArgs e)
+        {
+            decimal total = GetTotal();
+            decimal cash;
+
+            if (decimal.TryParse(txtCashOld.Text, out cash))
+            {
+                if (cash >= total)
+                {
+                    decimal change = cash - total;
+                    txtChangeOld.Text = change.ToString("N0") + " đ";
+                }
+                else
+                {
+                    MessageBox.Show("Khách đưa chưa đủ tiền!");
+                }
+            }
+            else
+            {
+                MessageBox.Show("Vui lòng nhập tiền khách đưa!");
+            }
+        }
+        // Note: parameterless constructor not needed for this form; removed to avoid duplicate InitializeComponent
+    }
+}

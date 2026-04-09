@@ -1,0 +1,154 @@
+﻿using System;
+using System.Drawing;
+using System.Windows.Forms;
+
+namespace LOGIN.UI
+{
+    public static class Theme
+    {
+        // Palette adjusted to match Login tone (olive / brown / dark)
+        public static readonly Color Primary = Color.OliveDrab;               // main buttons / highlights
+        public static readonly Color Accent = Color.Peru;                     // secondary accent (labels)
+        public static readonly Color Surface = Color.Black;                   // overall background to match login panel
+        public static readonly Color Card = Color.FromArgb(30, 30, 30);       // card / panel background
+        public static readonly Color Muted = Color.FromArgb(150, 150, 150);
+        public static readonly Color Success = Color.FromArgb(23, 160, 90);
+        public static readonly Color Danger = Color.FromArgb(220, 53, 69);
+        public static readonly Color Text = Color.FromArgb(240, 240, 240);
+        public static readonly Color Border = Color.FromArgb(60, 60, 60);
+        public static readonly Font DefaultFont = new Font("Times New Roman", 10F, FontStyle.Regular, GraphicsUnit.Point);
+
+        public static void ApplyForm(Form form)
+        {
+            form.BackColor = Surface;
+            form.Font = DefaultFont;
+            form.ForeColor = Text;
+            if (form.Padding == Padding.Empty) form.Padding = new Padding(8);
+        }
+
+        public static void StyleMenuStrip(MenuStrip ms)
+        {
+            if (ms == null) return;
+            ms.BackColor = Card;
+            ms.ForeColor = Primary;
+            ms.RenderMode = ToolStripRenderMode.System;
+            ms.Font = new Font(DefaultFont.FontFamily, 9F, FontStyle.Regular);
+        }
+
+        public static void StyleButton(Button btn, ButtonStyle style = ButtonStyle.Primary)
+        {
+            if (btn == null) return;
+            btn.FlatStyle = FlatStyle.Flat;
+            btn.FlatAppearance.BorderSize = 0;
+            btn.Font = new Font(DefaultFont.FontFamily, 10F, FontStyle.Bold);
+            btn.Padding = new Padding(8, 6, 8, 6);
+
+            switch (style)
+            {
+                case ButtonStyle.Primary:
+                    btn.BackColor = Primary; btn.ForeColor = Color.White; break;
+                case ButtonStyle.Secondary:
+                    btn.BackColor = Card; btn.ForeColor = Primary; btn.FlatAppearance.BorderColor = Border; btn.FlatAppearance.BorderSize = 1; break;
+                case ButtonStyle.Success:
+                    btn.BackColor = Success; btn.ForeColor = Color.White; break;
+                case ButtonStyle.Warning:
+                    btn.BackColor = Accent; btn.ForeColor = Color.White; break;
+                case ButtonStyle.Danger:
+                    btn.BackColor = Danger; btn.ForeColor = Color.White; break;
+            }
+        }
+
+        public static void StyleDataGridView(DataGridView dgv)
+        {
+            if (dgv == null) return;
+            dgv.EnableHeadersVisualStyles = false;
+            dgv.BackgroundColor = Surface;
+            dgv.GridColor = Border;
+            dgv.RowHeadersVisible = false;
+            dgv.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgv.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgv.ColumnHeadersDefaultCellStyle.BackColor = Card;
+            dgv.ColumnHeadersDefaultCellStyle.ForeColor = Primary;
+            dgv.ColumnHeadersDefaultCellStyle.Font = new Font(DefaultFont.FontFamily, 10F, FontStyle.Bold);
+            dgv.DefaultCellStyle.BackColor = Card;
+            dgv.DefaultCellStyle.ForeColor = Text;
+            dgv.DefaultCellStyle.SelectionBackColor = Color.FromArgb(80, 120, 180);
+            dgv.RowTemplate.Height = 30;
+        }
+
+        public static void StyleFlowPanel(FlowLayoutPanel pnl)
+        {
+            if (pnl == null) return;
+            pnl.BackColor = Surface;
+            pnl.Padding = new Padding(8);
+            pnl.AutoScroll = true;
+        }
+
+        public static void StyleCard(Control c)
+        {
+            if (c == null) return;
+            c.BackColor = Card;
+            c.ForeColor = Text;
+            c.Padding = new Padding(8);
+            c.Margin = new Padding(6);
+            c.Paint += (s, e) => { ControlPaint.DrawBorder(e.Graphics, c.ClientRectangle, Border, ButtonBorderStyle.Solid); };
+        }
+
+        // Apply theme recursively to a form and its child controls
+        public static void ApplyFormAndControls(Form form)
+        {
+            if (form == null) return;
+            ApplyForm(form);
+            ApplyControls(form.Controls);
+        }
+
+        static void ApplyControls(Control.ControlCollection controls)
+        {
+            foreach (Control c in controls)
+            {
+                try
+                {
+                    if (c is Panel || c is FlowLayoutPanel)
+                    {
+                        c.BackColor = Surface;
+                        c.ForeColor = Text;
+                    }
+                    else if (c is GroupBox)
+                    {
+                        c.BackColor = Card;
+                        c.ForeColor = Text;
+                    }
+                    else if (c is ListView)
+                    {
+                        var lv = c as ListView;
+                        lv.BackColor = Card;
+                        lv.ForeColor = Text;
+                        lv.GridLines = true;
+                    }
+                    else if (c is DataGridView)
+                    {
+                        StyleDataGridView(c as DataGridView);
+                    }
+                    else if (c is Button)
+                    {
+                        StyleButton(c as Button, ButtonStyle.Primary);
+                    }
+                    else if (c is Label)
+                    {
+                        c.ForeColor = Text;
+                    }
+                    else if (c is TextBox)
+                    {
+                        c.BackColor = Card;
+                        c.ForeColor = Text;
+                    }
+
+                    if (c.HasChildren) ApplyControls(c.Controls);
+                }
+                catch { }
+            }
+        }
+    }
+
+    public enum ButtonStyle { Primary, Secondary, Success, Warning, Danger }
+}

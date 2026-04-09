@@ -1,0 +1,1835 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>System.Deployment.4.0.0.0.Fakes</name>
+    </assembly>
+    <members>
+        <member name="T:System.Deployment.Application.Fakes.ShimApplicationDeployment">
+            <summary>Shim type of System.Deployment.Application.ApplicationDeployment</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimApplicationDeployment.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimApplicationDeployment.#ctor(System.Deployment.Application.ApplicationDeployment)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.ActivationUriGet">
+            <summary>Sets the Shim of ApplicationDeployment.get_ActivationUri(ApplicationDeployment this)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.ActivationUriGet">
+            <summary>Sets the Shim of ApplicationDeployment.get_ActivationUri(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.CheckForDetailedUpdate">
+            <summary>Sets the Shim of ApplicationDeployment.CheckForDetailedUpdate(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.CheckForDetailedUpdateBoolean">
+            <summary>Sets the Shim of ApplicationDeployment.CheckForDetailedUpdate(ApplicationDeployment this, Boolean persistUpdateCheckResult)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.CheckForUpdate">
+            <summary>Sets the Shim of ApplicationDeployment.CheckForUpdate(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.CheckForUpdateAsync">
+            <summary>Sets the Shim of ApplicationDeployment.CheckForUpdateAsync(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.CheckForUpdateAsyncCancel">
+            <summary>Sets the Shim of ApplicationDeployment.CheckForUpdateAsyncCancel(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.CheckForUpdateBoolean">
+            <summary>Sets the Shim of ApplicationDeployment.CheckForUpdate(ApplicationDeployment this, Boolean persistUpdateCheckResult)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.CheckForUpdateCompletedAddCheckForUpdateCompletedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.add_CheckForUpdateCompleted(ApplicationDeployment this, CheckForUpdateCompletedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.CheckForUpdateCompletedRemoveCheckForUpdateCompletedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.remove_CheckForUpdateCompleted(ApplicationDeployment this, CheckForUpdateCompletedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.CheckForUpdateProgressChangedAddDeploymentProgressChangedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.add_CheckForUpdateProgressChanged(ApplicationDeployment this, DeploymentProgressChangedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.CheckForUpdateProgressChangedRemoveDeploymentProgressChangedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.remove_CheckForUpdateProgressChanged(ApplicationDeployment this, DeploymentProgressChangedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.Constructor">
+            <summary>Sets the Shim of ApplicationDeployment.ApplicationDeployment(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.CurrentVersionGet">
+            <summary>Sets the Shim of ApplicationDeployment.get_CurrentVersion(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.DataDirectoryGet">
+            <summary>Sets the Shim of ApplicationDeployment.get_DataDirectory(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.DownloadFileGroupAsyncCancelString">
+            <summary>Sets the Shim of ApplicationDeployment.DownloadFileGroupAsyncCancel(ApplicationDeployment this, String groupName)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.DownloadFileGroupAsyncString">
+            <summary>Sets the Shim of ApplicationDeployment.DownloadFileGroupAsync(ApplicationDeployment this, String groupName)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.DownloadFileGroupAsyncStringObject">
+            <summary>Sets the Shim of ApplicationDeployment.DownloadFileGroupAsync(ApplicationDeployment this, String groupName, Object userState)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.DownloadFileGroupCompletedAddDownloadFileGroupCompletedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.add_DownloadFileGroupCompleted(ApplicationDeployment this, DownloadFileGroupCompletedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.DownloadFileGroupCompletedRemoveDownloadFileGroupCompletedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.remove_DownloadFileGroupCompleted(ApplicationDeployment this, DownloadFileGroupCompletedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.DownloadFileGroupProgressChangedAddDeploymentProgressChangedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.add_DownloadFileGroupProgressChanged(ApplicationDeployment this, DeploymentProgressChangedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.DownloadFileGroupProgressChangedRemoveDeploymentProgressChangedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.remove_DownloadFileGroupProgressChanged(ApplicationDeployment this, DeploymentProgressChangedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.DownloadFileGroupString">
+            <summary>Sets the Shim of ApplicationDeployment.DownloadFileGroup(ApplicationDeployment this, String groupName)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.IsFileGroupDownloadedString">
+            <summary>Sets the Shim of ApplicationDeployment.IsFileGroupDownloaded(ApplicationDeployment this, String groupName)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.IsFirstRunGet">
+            <summary>Sets the Shim of ApplicationDeployment.get_IsFirstRun(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.TimeOfLastUpdateCheckGet">
+            <summary>Sets the Shim of ApplicationDeployment.get_TimeOfLastUpdateCheck(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.Update">
+            <summary>Sets the Shim of ApplicationDeployment.Update(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.UpdateAsync">
+            <summary>Sets the Shim of ApplicationDeployment.UpdateAsync(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.UpdateAsyncCancel">
+            <summary>Sets the Shim of ApplicationDeployment.UpdateAsyncCancel(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.UpdateCompletedAddAsyncCompletedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.add_UpdateCompleted(ApplicationDeployment this, AsyncCompletedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.UpdateCompletedRemoveAsyncCompletedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.remove_UpdateCompleted(ApplicationDeployment this, AsyncCompletedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.UpdateLocationGet">
+            <summary>Sets the Shim of ApplicationDeployment.get_UpdateLocation(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.UpdateProgressChangedAddDeploymentProgressChangedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.add_UpdateProgressChanged(ApplicationDeployment this, DeploymentProgressChangedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.UpdateProgressChangedRemoveDeploymentProgressChangedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.remove_UpdateProgressChanged(ApplicationDeployment this, DeploymentProgressChangedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.UpdatedApplicationFullNameGet">
+            <summary>Sets the Shim of ApplicationDeployment.get_UpdatedApplicationFullName(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.AllInstances.UpdatedVersionGet">
+            <summary>Sets the Shim of ApplicationDeployment.get_UpdatedVersion(ApplicationDeployment this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimApplicationDeployment.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimApplicationDeployment.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.CheckForDetailedUpdate">
+            <summary>Sets the Shim of ApplicationDeployment.CheckForDetailedUpdate(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.CheckForDetailedUpdateBoolean">
+            <summary>Sets the Shim of ApplicationDeployment.CheckForDetailedUpdate(ApplicationDeployment this, Boolean persistUpdateCheckResult)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.CheckForUpdate">
+            <summary>Sets the Shim of ApplicationDeployment.CheckForUpdate(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.CheckForUpdateAsync">
+            <summary>Sets the Shim of ApplicationDeployment.CheckForUpdateAsync(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.CheckForUpdateAsyncCancel">
+            <summary>Sets the Shim of ApplicationDeployment.CheckForUpdateAsyncCancel(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.CheckForUpdateBoolean">
+            <summary>Sets the Shim of ApplicationDeployment.CheckForUpdate(ApplicationDeployment this, Boolean persistUpdateCheckResult)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.CheckForUpdateCompletedAddCheckForUpdateCompletedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.add_CheckForUpdateCompleted(ApplicationDeployment this, CheckForUpdateCompletedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.CheckForUpdateCompletedRemoveCheckForUpdateCompletedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.remove_CheckForUpdateCompleted(ApplicationDeployment this, CheckForUpdateCompletedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.CheckForUpdateProgressChangedAddDeploymentProgressChangedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.add_CheckForUpdateProgressChanged(ApplicationDeployment this, DeploymentProgressChangedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.CheckForUpdateProgressChangedRemoveDeploymentProgressChangedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.remove_CheckForUpdateProgressChanged(ApplicationDeployment this, DeploymentProgressChangedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.Constructor">
+            <summary>Sets the Shim of ApplicationDeployment.ApplicationDeployment(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.CurrentDeploymentGet">
+            <summary>Sets the Shim of ApplicationDeployment.get_CurrentDeployment()</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.CurrentVersionGet">
+            <summary>Sets the Shim of ApplicationDeployment.get_CurrentVersion(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.DataDirectoryGet">
+            <summary>Sets the Shim of ApplicationDeployment.get_DataDirectory(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.DownloadFileGroupAsyncCancelString">
+            <summary>Sets the Shim of ApplicationDeployment.DownloadFileGroupAsyncCancel(ApplicationDeployment this, String groupName)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.DownloadFileGroupAsyncString">
+            <summary>Sets the Shim of ApplicationDeployment.DownloadFileGroupAsync(ApplicationDeployment this, String groupName)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.DownloadFileGroupAsyncStringObject">
+            <summary>Sets the Shim of ApplicationDeployment.DownloadFileGroupAsync(ApplicationDeployment this, String groupName, Object userState)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.DownloadFileGroupCompletedAddDownloadFileGroupCompletedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.add_DownloadFileGroupCompleted(ApplicationDeployment this, DownloadFileGroupCompletedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.DownloadFileGroupCompletedRemoveDownloadFileGroupCompletedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.remove_DownloadFileGroupCompleted(ApplicationDeployment this, DownloadFileGroupCompletedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.DownloadFileGroupProgressChangedAddDeploymentProgressChangedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.add_DownloadFileGroupProgressChanged(ApplicationDeployment this, DeploymentProgressChangedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.DownloadFileGroupProgressChangedRemoveDeploymentProgressChangedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.remove_DownloadFileGroupProgressChanged(ApplicationDeployment this, DeploymentProgressChangedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.DownloadFileGroupString">
+            <summary>Sets the Shim of ApplicationDeployment.DownloadFileGroup(ApplicationDeployment this, String groupName)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.IsFileGroupDownloadedString">
+            <summary>Sets the Shim of ApplicationDeployment.IsFileGroupDownloaded(ApplicationDeployment this, String groupName)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.IsFirstRunGet">
+            <summary>Sets the Shim of ApplicationDeployment.get_IsFirstRun(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.IsNetworkDeployedGet">
+            <summary>Sets the Shim of ApplicationDeployment.get_IsNetworkDeployed()</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.StaticConstructor">
+            <summary>Sets the Shim of ApplicationDeployment.ApplicationDeployment()</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.TimeOfLastUpdateCheckGet">
+            <summary>Sets the Shim of ApplicationDeployment.get_TimeOfLastUpdateCheck(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.Update">
+            <summary>Sets the Shim of ApplicationDeployment.Update(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.UpdateAsync">
+            <summary>Sets the Shim of ApplicationDeployment.UpdateAsync(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.UpdateAsyncCancel">
+            <summary>Sets the Shim of ApplicationDeployment.UpdateAsyncCancel(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.UpdateCompletedAddAsyncCompletedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.add_UpdateCompleted(ApplicationDeployment this, AsyncCompletedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.UpdateCompletedRemoveAsyncCompletedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.remove_UpdateCompleted(ApplicationDeployment this, AsyncCompletedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.UpdateLocationGet">
+            <summary>Sets the Shim of ApplicationDeployment.get_UpdateLocation(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.UpdateProgressChangedAddDeploymentProgressChangedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.add_UpdateProgressChanged(ApplicationDeployment this, DeploymentProgressChangedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.UpdateProgressChangedRemoveDeploymentProgressChangedEventHandler">
+            <summary>Sets the Shim of ApplicationDeployment.remove_UpdateProgressChanged(ApplicationDeployment this, DeploymentProgressChangedEventHandler value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.UpdatedApplicationFullNameGet">
+            <summary>Sets the Shim of ApplicationDeployment.get_UpdatedApplicationFullName(ApplicationDeployment this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimApplicationDeployment.UpdatedVersionGet">
+            <summary>Sets the Shim of ApplicationDeployment.get_UpdatedVersion(ApplicationDeployment this)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimCheckForUpdateCompletedEventArgs">
+            <summary>Shim type of System.Deployment.Application.CheckForUpdateCompletedEventArgs</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimCheckForUpdateCompletedEventArgs.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimCheckForUpdateCompletedEventArgs.#ctor(System.Deployment.Application.CheckForUpdateCompletedEventArgs)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimCheckForUpdateCompletedEventArgs.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCheckForUpdateCompletedEventArgs.AllInstances.AvailableVersionGet">
+            <summary>Sets the Shim of CheckForUpdateCompletedEventArgs.get_AvailableVersion(CheckForUpdateCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCheckForUpdateCompletedEventArgs.AllInstances.IsUpdateRequiredGet">
+            <summary>Sets the Shim of CheckForUpdateCompletedEventArgs.get_IsUpdateRequired(CheckForUpdateCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCheckForUpdateCompletedEventArgs.AllInstances.MinimumRequiredVersionGet">
+            <summary>Sets the Shim of CheckForUpdateCompletedEventArgs.get_MinimumRequiredVersion(CheckForUpdateCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCheckForUpdateCompletedEventArgs.AllInstances.UpdateAvailableGet">
+            <summary>Sets the Shim of CheckForUpdateCompletedEventArgs.get_UpdateAvailable(CheckForUpdateCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCheckForUpdateCompletedEventArgs.AllInstances.UpdateSizeBytesGet">
+            <summary>Sets the Shim of CheckForUpdateCompletedEventArgs.get_UpdateSizeBytes(CheckForUpdateCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCheckForUpdateCompletedEventArgs.AvailableVersionGet">
+            <summary>Sets the Shim of CheckForUpdateCompletedEventArgs.get_AvailableVersion(CheckForUpdateCompletedEventArgs this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimCheckForUpdateCompletedEventArgs.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimCheckForUpdateCompletedEventArgs.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCheckForUpdateCompletedEventArgs.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCheckForUpdateCompletedEventArgs.ConstructorExceptionBooleanObjectBooleanVersionBooleanVersionInt64">
+            <summary>Sets the Shim of CheckForUpdateCompletedEventArgs.CheckForUpdateCompletedEventArgs(CheckForUpdateCompletedEventArgs this, Exception error, Boolean cancelled, Object userState, Boolean updateAvailable, Version availableVersion, Boolean isUpdateRequired, Version minimumRequiredVersion, Int64 updateSize)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCheckForUpdateCompletedEventArgs.IsUpdateRequiredGet">
+            <summary>Sets the Shim of CheckForUpdateCompletedEventArgs.get_IsUpdateRequired(CheckForUpdateCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCheckForUpdateCompletedEventArgs.MinimumRequiredVersionGet">
+            <summary>Sets the Shim of CheckForUpdateCompletedEventArgs.get_MinimumRequiredVersion(CheckForUpdateCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCheckForUpdateCompletedEventArgs.UpdateAvailableGet">
+            <summary>Sets the Shim of CheckForUpdateCompletedEventArgs.get_UpdateAvailable(CheckForUpdateCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCheckForUpdateCompletedEventArgs.UpdateSizeBytesGet">
+            <summary>Sets the Shim of CheckForUpdateCompletedEventArgs.get_UpdateSizeBytes(CheckForUpdateCompletedEventArgs this)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimCompatibleFramework">
+            <summary>Shim type of System.Deployment.Application.CompatibleFramework</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimCompatibleFramework.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimCompatibleFramework.#ctor(System.Deployment.Application.CompatibleFramework)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimCompatibleFramework.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFramework.AllInstances.ProfileGet">
+            <summary>Sets the Shim of CompatibleFramework.get_Profile(CompatibleFramework this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFramework.AllInstances.SupportedRuntimeGet">
+            <summary>Sets the Shim of CompatibleFramework.get_SupportedRuntime(CompatibleFramework this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFramework.AllInstances.TargetVersionGet">
+            <summary>Sets the Shim of CompatibleFramework.get_TargetVersion(CompatibleFramework this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimCompatibleFramework.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimCompatibleFramework.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFramework.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFramework.ProfileGet">
+            <summary>Sets the Shim of CompatibleFramework.get_Profile(CompatibleFramework this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFramework.SupportedRuntimeGet">
+            <summary>Sets the Shim of CompatibleFramework.get_SupportedRuntime(CompatibleFramework this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFramework.TargetVersionGet">
+            <summary>Sets the Shim of CompatibleFramework.get_TargetVersion(CompatibleFramework this)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimCompatibleFrameworkMissingException">
+            <summary>Shim type of System.Deployment.Application.CompatibleFrameworkMissingException</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimCompatibleFrameworkMissingException.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimCompatibleFrameworkMissingException.#ctor(System.Deployment.Application.CompatibleFrameworkMissingException)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimCompatibleFrameworkMissingException.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFrameworkMissingException.AllInstances.CompatibleFrameworksGet">
+            <summary>Sets the Shim of CompatibleFrameworkMissingException.get_CompatibleFrameworks(CompatibleFrameworkMissingException this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFrameworkMissingException.AllInstances.GetObjectDataSerializationInfoStreamingContext">
+            <summary>Sets the Shim of CompatibleFrameworkMissingException.GetObjectData(CompatibleFrameworkMissingException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimCompatibleFrameworkMissingException.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimCompatibleFrameworkMissingException.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFrameworkMissingException.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimCompatibleFrameworkMissingException.Bind(System.Runtime.Serialization.ISerializable)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFrameworkMissingException.CompatibleFrameworksGet">
+            <summary>Sets the Shim of CompatibleFrameworkMissingException.get_CompatibleFrameworks(CompatibleFrameworkMissingException this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFrameworkMissingException.Constructor">
+            <summary>Sets the Shim of CompatibleFrameworkMissingException.CompatibleFrameworkMissingException(CompatibleFrameworkMissingException this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFrameworkMissingException.ConstructorSerializationInfoStreamingContext">
+            <summary>Sets the Shim of CompatibleFrameworkMissingException.CompatibleFrameworkMissingException(CompatibleFrameworkMissingException this, SerializationInfo serializationInfo, StreamingContext streamingContext)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFrameworkMissingException.ConstructorString">
+            <summary>Sets the Shim of CompatibleFrameworkMissingException.CompatibleFrameworkMissingException(CompatibleFrameworkMissingException this, String message)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFrameworkMissingException.ConstructorStringException">
+            <summary>Sets the Shim of CompatibleFrameworkMissingException.CompatibleFrameworkMissingException(CompatibleFrameworkMissingException this, String message, Exception innerException)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFrameworkMissingException.ConstructorStringUriCompatibleFrameworks">
+            <summary>Sets the Shim of CompatibleFrameworkMissingException.CompatibleFrameworkMissingException(CompatibleFrameworkMissingException this, String message, Uri supportUrl, CompatibleFrameworks compatibleFrameworks)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFrameworkMissingException.GetObjectDataSerializationInfoStreamingContext">
+            <summary>Sets the Shim of CompatibleFrameworkMissingException.GetObjectData(CompatibleFrameworkMissingException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimCompatibleFrameworks">
+            <summary>Shim type of System.Deployment.Application.CompatibleFrameworks</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimCompatibleFrameworks.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimCompatibleFrameworks.#ctor(System.Deployment.Application.CompatibleFrameworks)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimCompatibleFrameworks.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFrameworks.AllInstances.FrameworksGet">
+            <summary>Sets the Shim of CompatibleFrameworks.get_Frameworks(CompatibleFrameworks this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFrameworks.AllInstances.SupportUrlGet">
+            <summary>Sets the Shim of CompatibleFrameworks.get_SupportUrl(CompatibleFrameworks this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimCompatibleFrameworks.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimCompatibleFrameworks.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFrameworks.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFrameworks.FrameworksGet">
+            <summary>Sets the Shim of CompatibleFrameworks.get_Frameworks(CompatibleFrameworks this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimCompatibleFrameworks.SupportUrlGet">
+            <summary>Sets the Shim of CompatibleFrameworks.get_SupportUrl(CompatibleFrameworks this)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimDependentPlatformMissingException">
+            <summary>Shim type of System.Deployment.Application.DependentPlatformMissingException</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDependentPlatformMissingException.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDependentPlatformMissingException.#ctor(System.Deployment.Application.DependentPlatformMissingException)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimDependentPlatformMissingException.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDependentPlatformMissingException.AllInstances.GetObjectDataSerializationInfoStreamingContext">
+            <summary>Sets the Shim of DependentPlatformMissingException.GetObjectData(DependentPlatformMissingException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDependentPlatformMissingException.AllInstances.SupportUrlGet">
+            <summary>Sets the Shim of DependentPlatformMissingException.get_SupportUrl(DependentPlatformMissingException this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDependentPlatformMissingException.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDependentPlatformMissingException.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDependentPlatformMissingException.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDependentPlatformMissingException.Bind(System.Runtime.Serialization.ISerializable)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDependentPlatformMissingException.Constructor">
+            <summary>Sets the Shim of DependentPlatformMissingException.DependentPlatformMissingException(DependentPlatformMissingException this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDependentPlatformMissingException.ConstructorSerializationInfoStreamingContext">
+            <summary>Sets the Shim of DependentPlatformMissingException.DependentPlatformMissingException(DependentPlatformMissingException this, SerializationInfo serializationInfo, StreamingContext streamingContext)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDependentPlatformMissingException.ConstructorString">
+            <summary>Sets the Shim of DependentPlatformMissingException.DependentPlatformMissingException(DependentPlatformMissingException this, String message)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDependentPlatformMissingException.ConstructorStringException">
+            <summary>Sets the Shim of DependentPlatformMissingException.DependentPlatformMissingException(DependentPlatformMissingException this, String message, Exception innerException)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDependentPlatformMissingException.ConstructorStringUri">
+            <summary>Sets the Shim of DependentPlatformMissingException.DependentPlatformMissingException(DependentPlatformMissingException this, String message, Uri supportUrl)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDependentPlatformMissingException.GetObjectDataSerializationInfoStreamingContext">
+            <summary>Sets the Shim of DependentPlatformMissingException.GetObjectData(DependentPlatformMissingException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDependentPlatformMissingException.SupportUrlGet">
+            <summary>Sets the Shim of DependentPlatformMissingException.get_SupportUrl(DependentPlatformMissingException this)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimDeploymentDownloadException">
+            <summary>Shim type of System.Deployment.Application.DeploymentDownloadException</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDeploymentDownloadException.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDeploymentDownloadException.#ctor(System.Deployment.Application.DeploymentDownloadException)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimDeploymentDownloadException.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDeploymentDownloadException.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDeploymentDownloadException.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentDownloadException.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDeploymentDownloadException.Bind(System.Runtime.Serialization.ISerializable)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentDownloadException.Constructor">
+            <summary>Sets the Shim of DeploymentDownloadException.DeploymentDownloadException(DeploymentDownloadException this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentDownloadException.ConstructorSerializationInfoStreamingContext">
+            <summary>Sets the Shim of DeploymentDownloadException.DeploymentDownloadException(DeploymentDownloadException this, SerializationInfo serializationInfo, StreamingContext streamingContext)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentDownloadException.ConstructorString">
+            <summary>Sets the Shim of DeploymentDownloadException.DeploymentDownloadException(DeploymentDownloadException this, String message)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentDownloadException.ConstructorStringException">
+            <summary>Sets the Shim of DeploymentDownloadException.DeploymentDownloadException(DeploymentDownloadException this, String message, Exception innerException)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimDeploymentException">
+            <summary>Shim type of System.Deployment.Application.DeploymentException</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDeploymentException.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDeploymentException.#ctor(System.Deployment.Application.DeploymentException)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimDeploymentException.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentException.AllInstances.GetObjectDataSerializationInfoStreamingContext">
+            <summary>Sets the Shim of DeploymentException.GetObjectData(DeploymentException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDeploymentException.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDeploymentException.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentException.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDeploymentException.Bind(System.Runtime.Serialization.ISerializable)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentException.Constructor">
+            <summary>Sets the Shim of DeploymentException.DeploymentException(DeploymentException this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentException.ConstructorSerializationInfoStreamingContext">
+            <summary>Sets the Shim of DeploymentException.DeploymentException(DeploymentException this, SerializationInfo serializationInfo, StreamingContext streamingContext)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentException.ConstructorString">
+            <summary>Sets the Shim of DeploymentException.DeploymentException(DeploymentException this, String message)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentException.ConstructorStringException">
+            <summary>Sets the Shim of DeploymentException.DeploymentException(DeploymentException this, String message, Exception innerException)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentException.GetObjectDataSerializationInfoStreamingContext">
+            <summary>Sets the Shim of DeploymentException.GetObjectData(DeploymentException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimDeploymentProgressChangedEventArgs">
+            <summary>Shim type of System.Deployment.Application.DeploymentProgressChangedEventArgs</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDeploymentProgressChangedEventArgs.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDeploymentProgressChangedEventArgs.#ctor(System.Deployment.Application.DeploymentProgressChangedEventArgs)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimDeploymentProgressChangedEventArgs.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentProgressChangedEventArgs.AllInstances.BytesCompletedGet">
+            <summary>Sets the Shim of DeploymentProgressChangedEventArgs.get_BytesCompleted(DeploymentProgressChangedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentProgressChangedEventArgs.AllInstances.BytesTotalGet">
+            <summary>Sets the Shim of DeploymentProgressChangedEventArgs.get_BytesTotal(DeploymentProgressChangedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentProgressChangedEventArgs.AllInstances.GroupGet">
+            <summary>Sets the Shim of DeploymentProgressChangedEventArgs.get_Group(DeploymentProgressChangedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentProgressChangedEventArgs.AllInstances.StateGet">
+            <summary>Sets the Shim of DeploymentProgressChangedEventArgs.get_State(DeploymentProgressChangedEventArgs this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDeploymentProgressChangedEventArgs.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDeploymentProgressChangedEventArgs.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentProgressChangedEventArgs.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentProgressChangedEventArgs.BytesCompletedGet">
+            <summary>Sets the Shim of DeploymentProgressChangedEventArgs.get_BytesCompleted(DeploymentProgressChangedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentProgressChangedEventArgs.BytesTotalGet">
+            <summary>Sets the Shim of DeploymentProgressChangedEventArgs.get_BytesTotal(DeploymentProgressChangedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentProgressChangedEventArgs.ConstructorInt32ObjectInt64Int64DeploymentProgressStateString">
+            <summary>Sets the Shim of DeploymentProgressChangedEventArgs.DeploymentProgressChangedEventArgs(DeploymentProgressChangedEventArgs this, Int32 progressPercentage, Object userState, Int64 bytesCompleted, Int64 bytesTotal, DeploymentProgressState state, String groupName)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentProgressChangedEventArgs.GroupGet">
+            <summary>Sets the Shim of DeploymentProgressChangedEventArgs.get_Group(DeploymentProgressChangedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentProgressChangedEventArgs.StateGet">
+            <summary>Sets the Shim of DeploymentProgressChangedEventArgs.get_State(DeploymentProgressChangedEventArgs this)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimDeploymentServiceCom">
+            <summary>Shim type of System.Deployment.Application.DeploymentServiceCom</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDeploymentServiceCom.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDeploymentServiceCom.#ctor(System.Deployment.Application.DeploymentServiceCom)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentServiceCom.ActivateApplicationExtensionStringStringString">
+            <summary>Sets the Shim of DeploymentServiceCom.ActivateApplicationExtension(DeploymentServiceCom this, String textualSubId, String deploymentProviderUrl, String targetAssociatedFile)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentServiceCom.ActivateDeploymentExStringInt32Int32">
+            <summary>Sets the Shim of DeploymentServiceCom.ActivateDeploymentEx(DeploymentServiceCom this, String deploymentLocation, Int32 unsignedPolicy, Int32 signedPolicy)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentServiceCom.ActivateDeploymentStringBoolean">
+            <summary>Sets the Shim of DeploymentServiceCom.ActivateDeployment(DeploymentServiceCom this, String deploymentLocation, Boolean isShortcut)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimDeploymentServiceCom.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentServiceCom.AllInstances.ActivateApplicationExtensionStringStringString">
+            <summary>Sets the Shim of DeploymentServiceCom.ActivateApplicationExtension(DeploymentServiceCom this, String textualSubId, String deploymentProviderUrl, String targetAssociatedFile)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentServiceCom.AllInstances.ActivateDeploymentExStringInt32Int32">
+            <summary>Sets the Shim of DeploymentServiceCom.ActivateDeploymentEx(DeploymentServiceCom this, String deploymentLocation, Int32 unsignedPolicy, Int32 signedPolicy)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentServiceCom.AllInstances.ActivateDeploymentStringBoolean">
+            <summary>Sets the Shim of DeploymentServiceCom.ActivateDeployment(DeploymentServiceCom this, String deploymentLocation, Boolean isShortcut)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentServiceCom.AllInstances.CheckForDeploymentUpdateString">
+            <summary>Sets the Shim of DeploymentServiceCom.CheckForDeploymentUpdate(DeploymentServiceCom this, String textualSubId)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentServiceCom.AllInstances.CleanOnlineAppCache">
+            <summary>Sets the Shim of DeploymentServiceCom.CleanOnlineAppCache(DeploymentServiceCom this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentServiceCom.AllInstances.EndServiceRightNow">
+            <summary>Sets the Shim of DeploymentServiceCom.EndServiceRightNow(DeploymentServiceCom this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentServiceCom.AllInstances.MaintainSubscriptionString">
+            <summary>Sets the Shim of DeploymentServiceCom.MaintainSubscription(DeploymentServiceCom this, String textualSubId)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDeploymentServiceCom.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDeploymentServiceCom.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentServiceCom.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentServiceCom.CheckForDeploymentUpdateString">
+            <summary>Sets the Shim of DeploymentServiceCom.CheckForDeploymentUpdate(DeploymentServiceCom this, String textualSubId)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentServiceCom.CleanOnlineAppCache">
+            <summary>Sets the Shim of DeploymentServiceCom.CleanOnlineAppCache(DeploymentServiceCom this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentServiceCom.Constructor">
+            <summary>Sets the Shim of DeploymentServiceCom.DeploymentServiceCom(DeploymentServiceCom this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentServiceCom.EndServiceRightNow">
+            <summary>Sets the Shim of DeploymentServiceCom.EndServiceRightNow(DeploymentServiceCom this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDeploymentServiceCom.MaintainSubscriptionString">
+            <summary>Sets the Shim of DeploymentServiceCom.MaintainSubscription(DeploymentServiceCom this, String textualSubId)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimDownloadApplicationCompletedEventArgs">
+            <summary>Shim type of System.Deployment.Application.DownloadApplicationCompletedEventArgs</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDownloadApplicationCompletedEventArgs.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDownloadApplicationCompletedEventArgs.#ctor(System.Deployment.Application.DownloadApplicationCompletedEventArgs)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimDownloadApplicationCompletedEventArgs.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDownloadApplicationCompletedEventArgs.AllInstances.LogFilePathGet">
+            <summary>Sets the Shim of DownloadApplicationCompletedEventArgs.get_LogFilePath(DownloadApplicationCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDownloadApplicationCompletedEventArgs.AllInstances.ShortcutAppIdGet">
+            <summary>Sets the Shim of DownloadApplicationCompletedEventArgs.get_ShortcutAppId(DownloadApplicationCompletedEventArgs this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDownloadApplicationCompletedEventArgs.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDownloadApplicationCompletedEventArgs.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDownloadApplicationCompletedEventArgs.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDownloadApplicationCompletedEventArgs.ConstructorAsyncCompletedEventArgsStringString">
+            <summary>Sets the Shim of DownloadApplicationCompletedEventArgs.DownloadApplicationCompletedEventArgs(DownloadApplicationCompletedEventArgs this, AsyncCompletedEventArgs e, String logFilePath, String shortcutAppId)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDownloadApplicationCompletedEventArgs.LogFilePathGet">
+            <summary>Sets the Shim of DownloadApplicationCompletedEventArgs.get_LogFilePath(DownloadApplicationCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDownloadApplicationCompletedEventArgs.ShortcutAppIdGet">
+            <summary>Sets the Shim of DownloadApplicationCompletedEventArgs.get_ShortcutAppId(DownloadApplicationCompletedEventArgs this)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimDownloadFileGroupCompletedEventArgs">
+            <summary>Shim type of System.Deployment.Application.DownloadFileGroupCompletedEventArgs</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDownloadFileGroupCompletedEventArgs.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDownloadFileGroupCompletedEventArgs.#ctor(System.Deployment.Application.DownloadFileGroupCompletedEventArgs)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimDownloadFileGroupCompletedEventArgs.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDownloadFileGroupCompletedEventArgs.AllInstances.GroupGet">
+            <summary>Sets the Shim of DownloadFileGroupCompletedEventArgs.get_Group(DownloadFileGroupCompletedEventArgs this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDownloadFileGroupCompletedEventArgs.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDownloadFileGroupCompletedEventArgs.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDownloadFileGroupCompletedEventArgs.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDownloadFileGroupCompletedEventArgs.ConstructorExceptionBooleanObjectString">
+            <summary>Sets the Shim of DownloadFileGroupCompletedEventArgs.DownloadFileGroupCompletedEventArgs(DownloadFileGroupCompletedEventArgs this, Exception error, Boolean cancelled, Object userState, String groupName)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDownloadFileGroupCompletedEventArgs.GroupGet">
+            <summary>Sets the Shim of DownloadFileGroupCompletedEventArgs.get_Group(DownloadFileGroupCompletedEventArgs this)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimDownloadProgressChangedEventArgs">
+            <summary>Shim type of System.Deployment.Application.DownloadProgressChangedEventArgs</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDownloadProgressChangedEventArgs.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDownloadProgressChangedEventArgs.#ctor(System.Deployment.Application.DownloadProgressChangedEventArgs)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimDownloadProgressChangedEventArgs.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDownloadProgressChangedEventArgs.AllInstances.BytesDownloadedGet">
+            <summary>Sets the Shim of DownloadProgressChangedEventArgs.get_BytesDownloaded(DownloadProgressChangedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDownloadProgressChangedEventArgs.AllInstances.StateGet">
+            <summary>Sets the Shim of DownloadProgressChangedEventArgs.get_State(DownloadProgressChangedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDownloadProgressChangedEventArgs.AllInstances.TotalBytesToDownloadGet">
+            <summary>Sets the Shim of DownloadProgressChangedEventArgs.get_TotalBytesToDownload(DownloadProgressChangedEventArgs this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDownloadProgressChangedEventArgs.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimDownloadProgressChangedEventArgs.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDownloadProgressChangedEventArgs.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDownloadProgressChangedEventArgs.BytesDownloadedGet">
+            <summary>Sets the Shim of DownloadProgressChangedEventArgs.get_BytesDownloaded(DownloadProgressChangedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDownloadProgressChangedEventArgs.ConstructorInt32ObjectInt64Int64DeploymentProgressState">
+            <summary>Sets the Shim of DownloadProgressChangedEventArgs.DownloadProgressChangedEventArgs(DownloadProgressChangedEventArgs this, Int32 progressPercentage, Object userState, Int64 bytesCompleted, Int64 bytesTotal, DeploymentProgressState downloadProgressState)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDownloadProgressChangedEventArgs.StateGet">
+            <summary>Sets the Shim of DownloadProgressChangedEventArgs.get_State(DownloadProgressChangedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimDownloadProgressChangedEventArgs.TotalBytesToDownloadGet">
+            <summary>Sets the Shim of DownloadProgressChangedEventArgs.get_TotalBytesToDownload(DownloadProgressChangedEventArgs this)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs">
+            <summary>Shim type of System.Deployment.Application.GetManifestCompletedEventArgs</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.#ctor(System.Deployment.Application.GetManifestCompletedEventArgs)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.ActivationContextGet">
+            <summary>Sets the Shim of GetManifestCompletedEventArgs.get_ActivationContext(GetManifestCompletedEventArgs this)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.AllInstances.ActivationContextGet">
+            <summary>Sets the Shim of GetManifestCompletedEventArgs.get_ActivationContext(GetManifestCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.AllInstances.ApplicationIdentityGet">
+            <summary>Sets the Shim of GetManifestCompletedEventArgs.get_ApplicationIdentity(GetManifestCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.AllInstances.ApplicationManifestGet">
+            <summary>Sets the Shim of GetManifestCompletedEventArgs.get_ApplicationManifest(GetManifestCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.AllInstances.DeploymentManifestGet">
+            <summary>Sets the Shim of GetManifestCompletedEventArgs.get_DeploymentManifest(GetManifestCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.AllInstances.IsCachedGet">
+            <summary>Sets the Shim of GetManifestCompletedEventArgs.get_IsCached(GetManifestCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.AllInstances.LogFilePathGet">
+            <summary>Sets the Shim of GetManifestCompletedEventArgs.get_LogFilePath(GetManifestCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.AllInstances.ProductNameGet">
+            <summary>Sets the Shim of GetManifestCompletedEventArgs.get_ProductName(GetManifestCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.AllInstances.SubscriptionIdentityGet">
+            <summary>Sets the Shim of GetManifestCompletedEventArgs.get_SubscriptionIdentity(GetManifestCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.AllInstances.SupportUriGet">
+            <summary>Sets the Shim of GetManifestCompletedEventArgs.get_SupportUri(GetManifestCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.AllInstances.VersionGet">
+            <summary>Sets the Shim of GetManifestCompletedEventArgs.get_Version(GetManifestCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.ApplicationIdentityGet">
+            <summary>Sets the Shim of GetManifestCompletedEventArgs.get_ApplicationIdentity(GetManifestCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.ApplicationManifestGet">
+            <summary>Sets the Shim of GetManifestCompletedEventArgs.get_ApplicationManifest(GetManifestCompletedEventArgs this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.DeploymentManifestGet">
+            <summary>Sets the Shim of GetManifestCompletedEventArgs.get_DeploymentManifest(GetManifestCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.IsCachedGet">
+            <summary>Sets the Shim of GetManifestCompletedEventArgs.get_IsCached(GetManifestCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.LogFilePathGet">
+            <summary>Sets the Shim of GetManifestCompletedEventArgs.get_LogFilePath(GetManifestCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.ProductNameGet">
+            <summary>Sets the Shim of GetManifestCompletedEventArgs.get_ProductName(GetManifestCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.SubscriptionIdentityGet">
+            <summary>Sets the Shim of GetManifestCompletedEventArgs.get_SubscriptionIdentity(GetManifestCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.SupportUriGet">
+            <summary>Sets the Shim of GetManifestCompletedEventArgs.get_SupportUri(GetManifestCompletedEventArgs this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimGetManifestCompletedEventArgs.VersionGet">
+            <summary>Sets the Shim of GetManifestCompletedEventArgs.get_Version(GetManifestCompletedEventArgs this)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimInPlaceHostingManager">
+            <summary>Shim type of System.Deployment.Application.InPlaceHostingManager</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.#ctor(System.Deployment.Application.InPlaceHostingManager)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.AllInstances.AssertApplicationRequirements">
+            <summary>Sets the Shim of InPlaceHostingManager.AssertApplicationRequirements(InPlaceHostingManager this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.AllInstances.AssertApplicationRequirementsBoolean">
+            <summary>Sets the Shim of InPlaceHostingManager.AssertApplicationRequirements(InPlaceHostingManager this, Boolean grantApplicationTrust)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.AllInstances.CancelAsync">
+            <summary>Sets the Shim of InPlaceHostingManager.CancelAsync(InPlaceHostingManager this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.AllInstances.Dispose">
+            <summary>Sets the Shim of InPlaceHostingManager.Dispose(InPlaceHostingManager this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.AllInstances.DownloadApplicationAsync">
+            <summary>Sets the Shim of InPlaceHostingManager.DownloadApplicationAsync(InPlaceHostingManager this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.AllInstances.DownloadApplicationCompletedAddEventHandlerOfDownloadApplicationCompletedEventArgs">
+            <summary>Sets the Shim of InPlaceHostingManager.add_DownloadApplicationCompleted(InPlaceHostingManager this, EventHandler`1 value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.AllInstances.DownloadApplicationCompletedRemoveEventHandlerOfDownloadApplicationCompletedEventArgs">
+            <summary>Sets the Shim of InPlaceHostingManager.remove_DownloadApplicationCompleted(InPlaceHostingManager this, EventHandler`1 value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.AllInstances.DownloadProgressChangedAddEventHandlerOfDownloadProgressChangedEventArgs">
+            <summary>Sets the Shim of InPlaceHostingManager.add_DownloadProgressChanged(InPlaceHostingManager this, EventHandler`1 value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.AllInstances.DownloadProgressChangedRemoveEventHandlerOfDownloadProgressChangedEventArgs">
+            <summary>Sets the Shim of InPlaceHostingManager.remove_DownloadProgressChanged(InPlaceHostingManager this, EventHandler`1 value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.AllInstances.Execute">
+            <summary>Sets the Shim of InPlaceHostingManager.Execute(InPlaceHostingManager this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.AllInstances.GetManifestAsync">
+            <summary>Sets the Shim of InPlaceHostingManager.GetManifestAsync(InPlaceHostingManager this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.AllInstances.GetManifestCompletedAddEventHandlerOfGetManifestCompletedEventArgs">
+            <summary>Sets the Shim of InPlaceHostingManager.add_GetManifestCompleted(InPlaceHostingManager this, EventHandler`1 value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.AllInstances.GetManifestCompletedRemoveEventHandlerOfGetManifestCompletedEventArgs">
+            <summary>Sets the Shim of InPlaceHostingManager.remove_GetManifestCompleted(InPlaceHostingManager this, EventHandler`1 value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.AssertApplicationRequirements">
+            <summary>Sets the Shim of InPlaceHostingManager.AssertApplicationRequirements(InPlaceHostingManager this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.AssertApplicationRequirementsBoolean">
+            <summary>Sets the Shim of InPlaceHostingManager.AssertApplicationRequirements(InPlaceHostingManager this, Boolean grantApplicationTrust)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.Bind(System.IDisposable)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.CancelAsync">
+            <summary>Sets the Shim of InPlaceHostingManager.CancelAsync(InPlaceHostingManager this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.ConstructorUri">
+            <summary>Sets the Shim of InPlaceHostingManager.InPlaceHostingManager(InPlaceHostingManager this, Uri deploymentManifest)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.ConstructorUriBoolean">
+            <summary>Sets the Shim of InPlaceHostingManager.InPlaceHostingManager(InPlaceHostingManager this, Uri deploymentManifest, Boolean launchInHostProcess)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.Dispose">
+            <summary>Sets the Shim of InPlaceHostingManager.Dispose(InPlaceHostingManager this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.DownloadApplicationAsync">
+            <summary>Sets the Shim of InPlaceHostingManager.DownloadApplicationAsync(InPlaceHostingManager this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.DownloadApplicationCompletedAddEventHandlerOfDownloadApplicationCompletedEventArgs">
+            <summary>Sets the Shim of InPlaceHostingManager.add_DownloadApplicationCompleted(InPlaceHostingManager this, EventHandler`1 value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.DownloadApplicationCompletedRemoveEventHandlerOfDownloadApplicationCompletedEventArgs">
+            <summary>Sets the Shim of InPlaceHostingManager.remove_DownloadApplicationCompleted(InPlaceHostingManager this, EventHandler`1 value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.DownloadProgressChangedAddEventHandlerOfDownloadProgressChangedEventArgs">
+            <summary>Sets the Shim of InPlaceHostingManager.add_DownloadProgressChanged(InPlaceHostingManager this, EventHandler`1 value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.DownloadProgressChangedRemoveEventHandlerOfDownloadProgressChangedEventArgs">
+            <summary>Sets the Shim of InPlaceHostingManager.remove_DownloadProgressChanged(InPlaceHostingManager this, EventHandler`1 value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.Execute">
+            <summary>Sets the Shim of InPlaceHostingManager.Execute(InPlaceHostingManager this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.GetManifestAsync">
+            <summary>Sets the Shim of InPlaceHostingManager.GetManifestAsync(InPlaceHostingManager this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.GetManifestCompletedAddEventHandlerOfGetManifestCompletedEventArgs">
+            <summary>Sets the Shim of InPlaceHostingManager.add_GetManifestCompleted(InPlaceHostingManager this, EventHandler`1 value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.GetManifestCompletedRemoveEventHandlerOfGetManifestCompletedEventArgs">
+            <summary>Sets the Shim of InPlaceHostingManager.remove_GetManifestCompleted(InPlaceHostingManager this, EventHandler`1 value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.UninstallCustomAddInString">
+            <summary>Sets the Shim of InPlaceHostingManager.UninstallCustomAddIn(String subscriptionId)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInPlaceHostingManager.UninstallCustomUXApplicationString">
+            <summary>Sets the Shim of InPlaceHostingManager.UninstallCustomUXApplication(String subscriptionId)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimInvalidDeploymentException">
+            <summary>Shim type of System.Deployment.Application.InvalidDeploymentException</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimInvalidDeploymentException.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimInvalidDeploymentException.#ctor(System.Deployment.Application.InvalidDeploymentException)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimInvalidDeploymentException.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimInvalidDeploymentException.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimInvalidDeploymentException.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInvalidDeploymentException.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimInvalidDeploymentException.Bind(System.Runtime.Serialization.ISerializable)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInvalidDeploymentException.Constructor">
+            <summary>Sets the Shim of InvalidDeploymentException.InvalidDeploymentException(InvalidDeploymentException this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInvalidDeploymentException.ConstructorSerializationInfoStreamingContext">
+            <summary>Sets the Shim of InvalidDeploymentException.InvalidDeploymentException(InvalidDeploymentException this, SerializationInfo serializationInfo, StreamingContext streamingContext)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInvalidDeploymentException.ConstructorString">
+            <summary>Sets the Shim of InvalidDeploymentException.InvalidDeploymentException(InvalidDeploymentException this, String message)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimInvalidDeploymentException.ConstructorStringException">
+            <summary>Sets the Shim of InvalidDeploymentException.InvalidDeploymentException(InvalidDeploymentException this, String message, Exception innerException)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimSupportedRuntimeMissingException">
+            <summary>Shim type of System.Deployment.Application.SupportedRuntimeMissingException</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimSupportedRuntimeMissingException.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimSupportedRuntimeMissingException.#ctor(System.Deployment.Application.SupportedRuntimeMissingException)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimSupportedRuntimeMissingException.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimSupportedRuntimeMissingException.AllInstances.GetObjectDataSerializationInfoStreamingContext">
+            <summary>Sets the Shim of SupportedRuntimeMissingException.GetObjectData(SupportedRuntimeMissingException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimSupportedRuntimeMissingException.AllInstances.SupportedRuntimeVersionGet">
+            <summary>Sets the Shim of SupportedRuntimeMissingException.get_SupportedRuntimeVersion(SupportedRuntimeMissingException this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimSupportedRuntimeMissingException.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimSupportedRuntimeMissingException.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimSupportedRuntimeMissingException.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimSupportedRuntimeMissingException.Bind(System.Runtime.Serialization.ISerializable)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimSupportedRuntimeMissingException.Constructor">
+            <summary>Sets the Shim of SupportedRuntimeMissingException.SupportedRuntimeMissingException(SupportedRuntimeMissingException this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimSupportedRuntimeMissingException.ConstructorSerializationInfoStreamingContext">
+            <summary>Sets the Shim of SupportedRuntimeMissingException.SupportedRuntimeMissingException(SupportedRuntimeMissingException this, SerializationInfo serializationInfo, StreamingContext streamingContext)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimSupportedRuntimeMissingException.ConstructorString">
+            <summary>Sets the Shim of SupportedRuntimeMissingException.SupportedRuntimeMissingException(SupportedRuntimeMissingException this, String message)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimSupportedRuntimeMissingException.ConstructorStringException">
+            <summary>Sets the Shim of SupportedRuntimeMissingException.SupportedRuntimeMissingException(SupportedRuntimeMissingException this, String message, Exception innerException)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimSupportedRuntimeMissingException.ConstructorStringUriString">
+            <summary>Sets the Shim of SupportedRuntimeMissingException.SupportedRuntimeMissingException(SupportedRuntimeMissingException this, String message, Uri supportUrl, String supportedRuntimeVersion)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimSupportedRuntimeMissingException.GetObjectDataSerializationInfoStreamingContext">
+            <summary>Sets the Shim of SupportedRuntimeMissingException.GetObjectData(SupportedRuntimeMissingException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimSupportedRuntimeMissingException.SupportedRuntimeVersionGet">
+            <summary>Sets the Shim of SupportedRuntimeMissingException.get_SupportedRuntimeVersion(SupportedRuntimeMissingException this)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimTrustNotGrantedException">
+            <summary>Shim type of System.Deployment.Application.TrustNotGrantedException</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimTrustNotGrantedException.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimTrustNotGrantedException.#ctor(System.Deployment.Application.TrustNotGrantedException)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimTrustNotGrantedException.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimTrustNotGrantedException.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimTrustNotGrantedException.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimTrustNotGrantedException.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimTrustNotGrantedException.Bind(System.Runtime.Serialization.ISerializable)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimTrustNotGrantedException.Constructor">
+            <summary>Sets the Shim of TrustNotGrantedException.TrustNotGrantedException(TrustNotGrantedException this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimTrustNotGrantedException.ConstructorSerializationInfoStreamingContext">
+            <summary>Sets the Shim of TrustNotGrantedException.TrustNotGrantedException(TrustNotGrantedException this, SerializationInfo serializationInfo, StreamingContext streamingContext)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimTrustNotGrantedException.ConstructorString">
+            <summary>Sets the Shim of TrustNotGrantedException.TrustNotGrantedException(TrustNotGrantedException this, String message)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimTrustNotGrantedException.ConstructorStringException">
+            <summary>Sets the Shim of TrustNotGrantedException.TrustNotGrantedException(TrustNotGrantedException this, String message, Exception innerException)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimUpdateCheckInfo">
+            <summary>Shim type of System.Deployment.Application.UpdateCheckInfo</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimUpdateCheckInfo.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimUpdateCheckInfo.#ctor(System.Deployment.Application.UpdateCheckInfo)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.ShimUpdateCheckInfo.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimUpdateCheckInfo.AllInstances.AvailableVersionGet">
+            <summary>Sets the Shim of UpdateCheckInfo.get_AvailableVersion(UpdateCheckInfo this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimUpdateCheckInfo.AllInstances.IsUpdateRequiredGet">
+            <summary>Sets the Shim of UpdateCheckInfo.get_IsUpdateRequired(UpdateCheckInfo this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimUpdateCheckInfo.AllInstances.MinimumRequiredVersionGet">
+            <summary>Sets the Shim of UpdateCheckInfo.get_MinimumRequiredVersion(UpdateCheckInfo this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimUpdateCheckInfo.AllInstances.UpdateAvailableGet">
+            <summary>Sets the Shim of UpdateCheckInfo.get_UpdateAvailable(UpdateCheckInfo this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimUpdateCheckInfo.AllInstances.UpdateSizeBytesGet">
+            <summary>Sets the Shim of UpdateCheckInfo.get_UpdateSizeBytes(UpdateCheckInfo this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimUpdateCheckInfo.AvailableVersionGet">
+            <summary>Sets the Shim of UpdateCheckInfo.get_AvailableVersion(UpdateCheckInfo this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimUpdateCheckInfo.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.ShimUpdateCheckInfo.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimUpdateCheckInfo.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimUpdateCheckInfo.ConstructorBooleanVersionBooleanVersionInt64">
+            <summary>Sets the Shim of UpdateCheckInfo.UpdateCheckInfo(UpdateCheckInfo this, Boolean updateAvailable, Version availableVersion, Boolean isUpdateRequired, Version minimumRequiredVersion, Int64 updateSize)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimUpdateCheckInfo.IsUpdateRequiredGet">
+            <summary>Sets the Shim of UpdateCheckInfo.get_IsUpdateRequired(UpdateCheckInfo this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimUpdateCheckInfo.MinimumRequiredVersionGet">
+            <summary>Sets the Shim of UpdateCheckInfo.get_MinimumRequiredVersion(UpdateCheckInfo this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimUpdateCheckInfo.UpdateAvailableGet">
+            <summary>Sets the Shim of UpdateCheckInfo.get_UpdateAvailable(UpdateCheckInfo this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.ShimUpdateCheckInfo.UpdateSizeBytesGet">
+            <summary>Sets the Shim of UpdateCheckInfo.get_UpdateSizeBytes(UpdateCheckInfo this)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException">
+            <summary>Stub type of System.Deployment.Application.CompatibleFrameworkMissingException</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.#ctor">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.#ctor(System.String)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.#ctor(System.String,System.Exception)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.AttachBackingFieldToHelpLink">
+            <summary>Attaches delegates to emulate StubCompatibleFrameworkMissingException.HelpLink as a property with a backing field.</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.AttachBackingFieldToSource">
+            <summary>Attaches delegates to emulate StubCompatibleFrameworkMissingException.Source as a property with a backing field.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.CallBase">
+            <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.Data">
+            <summary>Sets the stub of Exception.get_Data(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.DataGet">
+            <summary>Sets the stub of Exception.get_Data(Exception this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.GetBaseException">
+            <summary>Sets the Stub of Exception.GetBaseException(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.GetBaseException01">
+            <summary>Sets the stub of Exception.GetBaseException(Exception this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>Sets the Stub of CompatibleFrameworkMissingException.GetObjectData(CompatibleFrameworkMissingException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.GetObjectDataSerializationInfoStreamingContext">
+            <summary>Sets the stub of CompatibleFrameworkMissingException.GetObjectData(CompatibleFrameworkMissingException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.HelpLink">
+            <summary>Sets the stub of Exception.get_HelpLink(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.HelpLinkGet">
+            <summary>Sets the stub of Exception.get_HelpLink(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.HelpLinkSetString">
+            <summary>Sets the stub of Exception.set_HelpLink(Exception this, String value)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.InitializeStub">
+            <summary>Initializes a new instance of type StubCompatibleFrameworkMissingException</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.InstanceBehavior">
+            <summary>Gets or sets the instance behavior.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.InstanceObserver">
+            <summary>Gets or sets the instance observer.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.Message">
+            <summary>Sets the stub of Exception.get_Message(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.MessageGet">
+            <summary>Sets the stub of Exception.get_Message(Exception this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.Source">
+            <summary>Sets the stub of Exception.get_Source(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.SourceGet">
+            <summary>Sets the stub of Exception.get_Source(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.SourceSetString">
+            <summary>Sets the stub of Exception.set_Source(Exception this, String value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.StackTrace">
+            <summary>Sets the stub of Exception.get_StackTrace(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.StackTraceGet">
+            <summary>Sets the stub of Exception.get_StackTrace(Exception this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.ToString">
+            <summary>Sets the Stub of Exception.ToString(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubCompatibleFrameworkMissingException.ToString01">
+            <summary>Sets the stub of Exception.ToString(Exception this)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.StubDependentPlatformMissingException">
+            <summary>Stub type of System.Deployment.Application.DependentPlatformMissingException</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.#ctor">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.#ctor(System.String)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.#ctor(System.String,System.Uri)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.#ctor(System.String,System.Exception)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.AttachBackingFieldToHelpLink">
+            <summary>Attaches delegates to emulate StubDependentPlatformMissingException.HelpLink as a property with a backing field.</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.AttachBackingFieldToSource">
+            <summary>Attaches delegates to emulate StubDependentPlatformMissingException.Source as a property with a backing field.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.CallBase">
+            <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.Data">
+            <summary>Sets the stub of Exception.get_Data(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.DataGet">
+            <summary>Sets the stub of Exception.get_Data(Exception this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.GetBaseException">
+            <summary>Sets the Stub of Exception.GetBaseException(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.GetBaseException01">
+            <summary>Sets the stub of Exception.GetBaseException(Exception this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>Sets the Stub of DependentPlatformMissingException.GetObjectData(DependentPlatformMissingException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.GetObjectDataSerializationInfoStreamingContext">
+            <summary>Sets the stub of DependentPlatformMissingException.GetObjectData(DependentPlatformMissingException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.HelpLink">
+            <summary>Sets the stub of Exception.get_HelpLink(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.HelpLinkGet">
+            <summary>Sets the stub of Exception.get_HelpLink(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.HelpLinkSetString">
+            <summary>Sets the stub of Exception.set_HelpLink(Exception this, String value)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.InitializeStub">
+            <summary>Initializes a new instance of type StubDependentPlatformMissingException</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.InstanceBehavior">
+            <summary>Gets or sets the instance behavior.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.InstanceObserver">
+            <summary>Gets or sets the instance observer.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.Message">
+            <summary>Sets the stub of Exception.get_Message(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.MessageGet">
+            <summary>Sets the stub of Exception.get_Message(Exception this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.Source">
+            <summary>Sets the stub of Exception.get_Source(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.SourceGet">
+            <summary>Sets the stub of Exception.get_Source(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.SourceSetString">
+            <summary>Sets the stub of Exception.set_Source(Exception this, String value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.StackTrace">
+            <summary>Sets the stub of Exception.get_StackTrace(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.StackTraceGet">
+            <summary>Sets the stub of Exception.get_StackTrace(Exception this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.ToString">
+            <summary>Sets the Stub of Exception.ToString(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDependentPlatformMissingException.ToString01">
+            <summary>Sets the stub of Exception.ToString(Exception this)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.StubDeploymentDownloadException">
+            <summary>Stub type of System.Deployment.Application.DeploymentDownloadException</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentDownloadException.#ctor">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentDownloadException.#ctor(System.String)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentDownloadException.#ctor(System.String,System.Exception)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentDownloadException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentDownloadException.AttachBackingFieldToHelpLink">
+            <summary>Attaches delegates to emulate StubDeploymentDownloadException.HelpLink as a property with a backing field.</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentDownloadException.AttachBackingFieldToSource">
+            <summary>Attaches delegates to emulate StubDeploymentDownloadException.Source as a property with a backing field.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDeploymentDownloadException.CallBase">
+            <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDeploymentDownloadException.Data">
+            <summary>Sets the stub of Exception.get_Data(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDeploymentDownloadException.DataGet">
+            <summary>Sets the stub of Exception.get_Data(Exception this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentDownloadException.GetBaseException">
+            <summary>Sets the Stub of Exception.GetBaseException(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDeploymentDownloadException.GetBaseException01">
+            <summary>Sets the stub of Exception.GetBaseException(Exception this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentDownloadException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>Sets the Stub of DeploymentException.GetObjectData(DeploymentException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDeploymentDownloadException.GetObjectDataSerializationInfoStreamingContext">
+            <summary>Sets the stub of DeploymentException.GetObjectData(DeploymentException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDeploymentDownloadException.HelpLink">
+            <summary>Sets the stub of Exception.get_HelpLink(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDeploymentDownloadException.HelpLinkGet">
+            <summary>Sets the stub of Exception.get_HelpLink(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDeploymentDownloadException.HelpLinkSetString">
+            <summary>Sets the stub of Exception.set_HelpLink(Exception this, String value)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentDownloadException.InitializeStub">
+            <summary>Initializes a new instance of type StubDeploymentDownloadException</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDeploymentDownloadException.InstanceBehavior">
+            <summary>Gets or sets the instance behavior.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDeploymentDownloadException.InstanceObserver">
+            <summary>Gets or sets the instance observer.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDeploymentDownloadException.Message">
+            <summary>Sets the stub of Exception.get_Message(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDeploymentDownloadException.MessageGet">
+            <summary>Sets the stub of Exception.get_Message(Exception this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDeploymentDownloadException.Source">
+            <summary>Sets the stub of Exception.get_Source(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDeploymentDownloadException.SourceGet">
+            <summary>Sets the stub of Exception.get_Source(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDeploymentDownloadException.SourceSetString">
+            <summary>Sets the stub of Exception.set_Source(Exception this, String value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDeploymentDownloadException.StackTrace">
+            <summary>Sets the stub of Exception.get_StackTrace(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDeploymentDownloadException.StackTraceGet">
+            <summary>Sets the stub of Exception.get_StackTrace(Exception this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentDownloadException.ToString">
+            <summary>Sets the Stub of Exception.ToString(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDeploymentDownloadException.ToString01">
+            <summary>Sets the stub of Exception.ToString(Exception this)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.StubDeploymentException">
+            <summary>Stub type of System.Deployment.Application.DeploymentException</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentException.#ctor">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentException.#ctor(System.String)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentException.#ctor(System.String,System.Exception)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentException.AttachBackingFieldToHelpLink">
+            <summary>Attaches delegates to emulate StubDeploymentException.HelpLink as a property with a backing field.</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentException.AttachBackingFieldToSource">
+            <summary>Attaches delegates to emulate StubDeploymentException.Source as a property with a backing field.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDeploymentException.CallBase">
+            <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDeploymentException.Data">
+            <summary>Sets the stub of Exception.get_Data(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDeploymentException.DataGet">
+            <summary>Sets the stub of Exception.get_Data(Exception this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentException.GetBaseException">
+            <summary>Sets the Stub of Exception.GetBaseException(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDeploymentException.GetBaseException01">
+            <summary>Sets the stub of Exception.GetBaseException(Exception this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>Sets the Stub of DeploymentException.GetObjectData(DeploymentException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDeploymentException.GetObjectDataSerializationInfoStreamingContext">
+            <summary>Sets the stub of DeploymentException.GetObjectData(DeploymentException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDeploymentException.HelpLink">
+            <summary>Sets the stub of Exception.get_HelpLink(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDeploymentException.HelpLinkGet">
+            <summary>Sets the stub of Exception.get_HelpLink(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDeploymentException.HelpLinkSetString">
+            <summary>Sets the stub of Exception.set_HelpLink(Exception this, String value)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentException.InitializeStub">
+            <summary>Initializes a new instance of type StubDeploymentException</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDeploymentException.InstanceBehavior">
+            <summary>Gets or sets the instance behavior.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDeploymentException.InstanceObserver">
+            <summary>Gets or sets the instance observer.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDeploymentException.Message">
+            <summary>Sets the stub of Exception.get_Message(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDeploymentException.MessageGet">
+            <summary>Sets the stub of Exception.get_Message(Exception this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDeploymentException.Source">
+            <summary>Sets the stub of Exception.get_Source(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDeploymentException.SourceGet">
+            <summary>Sets the stub of Exception.get_Source(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDeploymentException.SourceSetString">
+            <summary>Sets the stub of Exception.set_Source(Exception this, String value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDeploymentException.StackTrace">
+            <summary>Sets the stub of Exception.get_StackTrace(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDeploymentException.StackTraceGet">
+            <summary>Sets the stub of Exception.get_StackTrace(Exception this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentException.ToString">
+            <summary>Sets the Stub of Exception.ToString(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubDeploymentException.ToString01">
+            <summary>Sets the stub of Exception.ToString(Exception this)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.StubDeploymentServiceCom">
+            <summary>Stub type of System.Deployment.Application.DeploymentServiceCom</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentServiceCom.#ctor">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDeploymentServiceCom.CallBase">
+            <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubDeploymentServiceCom.InitializeStub">
+            <summary>Initializes a new instance of type StubDeploymentServiceCom</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDeploymentServiceCom.InstanceBehavior">
+            <summary>Gets or sets the instance behavior.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubDeploymentServiceCom.InstanceObserver">
+            <summary>Gets or sets the instance observer.</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.StubInPlaceHostingManager">
+            <summary>Stub type of System.Deployment.Application.InPlaceHostingManager</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubInPlaceHostingManager.#ctor(System.Uri)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubInPlaceHostingManager.#ctor(System.Uri,System.Boolean)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubInPlaceHostingManager.CallBase">
+            <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubInPlaceHostingManager.InitializeStub">
+            <summary>Initializes a new instance of type StubInPlaceHostingManager</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubInPlaceHostingManager.InstanceBehavior">
+            <summary>Gets or sets the instance behavior.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubInPlaceHostingManager.InstanceObserver">
+            <summary>Gets or sets the instance observer.</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.StubInvalidDeploymentException">
+            <summary>Stub type of System.Deployment.Application.InvalidDeploymentException</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubInvalidDeploymentException.#ctor">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubInvalidDeploymentException.#ctor(System.String)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubInvalidDeploymentException.#ctor(System.String,System.Exception)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubInvalidDeploymentException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubInvalidDeploymentException.AttachBackingFieldToHelpLink">
+            <summary>Attaches delegates to emulate StubInvalidDeploymentException.HelpLink as a property with a backing field.</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubInvalidDeploymentException.AttachBackingFieldToSource">
+            <summary>Attaches delegates to emulate StubInvalidDeploymentException.Source as a property with a backing field.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubInvalidDeploymentException.CallBase">
+            <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubInvalidDeploymentException.Data">
+            <summary>Sets the stub of Exception.get_Data(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubInvalidDeploymentException.DataGet">
+            <summary>Sets the stub of Exception.get_Data(Exception this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubInvalidDeploymentException.GetBaseException">
+            <summary>Sets the Stub of Exception.GetBaseException(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubInvalidDeploymentException.GetBaseException01">
+            <summary>Sets the stub of Exception.GetBaseException(Exception this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubInvalidDeploymentException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>Sets the Stub of DeploymentException.GetObjectData(DeploymentException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubInvalidDeploymentException.GetObjectDataSerializationInfoStreamingContext">
+            <summary>Sets the stub of DeploymentException.GetObjectData(DeploymentException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubInvalidDeploymentException.HelpLink">
+            <summary>Sets the stub of Exception.get_HelpLink(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubInvalidDeploymentException.HelpLinkGet">
+            <summary>Sets the stub of Exception.get_HelpLink(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubInvalidDeploymentException.HelpLinkSetString">
+            <summary>Sets the stub of Exception.set_HelpLink(Exception this, String value)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubInvalidDeploymentException.InitializeStub">
+            <summary>Initializes a new instance of type StubInvalidDeploymentException</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubInvalidDeploymentException.InstanceBehavior">
+            <summary>Gets or sets the instance behavior.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubInvalidDeploymentException.InstanceObserver">
+            <summary>Gets or sets the instance observer.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubInvalidDeploymentException.Message">
+            <summary>Sets the stub of Exception.get_Message(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubInvalidDeploymentException.MessageGet">
+            <summary>Sets the stub of Exception.get_Message(Exception this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubInvalidDeploymentException.Source">
+            <summary>Sets the stub of Exception.get_Source(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubInvalidDeploymentException.SourceGet">
+            <summary>Sets the stub of Exception.get_Source(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubInvalidDeploymentException.SourceSetString">
+            <summary>Sets the stub of Exception.set_Source(Exception this, String value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubInvalidDeploymentException.StackTrace">
+            <summary>Sets the stub of Exception.get_StackTrace(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubInvalidDeploymentException.StackTraceGet">
+            <summary>Sets the stub of Exception.get_StackTrace(Exception this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubInvalidDeploymentException.ToString">
+            <summary>Sets the Stub of Exception.ToString(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubInvalidDeploymentException.ToString01">
+            <summary>Sets the stub of Exception.ToString(Exception this)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException">
+            <summary>Stub type of System.Deployment.Application.SupportedRuntimeMissingException</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.#ctor">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.#ctor(System.String)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.#ctor(System.String,System.Exception)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.AttachBackingFieldToHelpLink">
+            <summary>Attaches delegates to emulate StubSupportedRuntimeMissingException.HelpLink as a property with a backing field.</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.AttachBackingFieldToSource">
+            <summary>Attaches delegates to emulate StubSupportedRuntimeMissingException.Source as a property with a backing field.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.CallBase">
+            <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.Data">
+            <summary>Sets the stub of Exception.get_Data(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.DataGet">
+            <summary>Sets the stub of Exception.get_Data(Exception this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.GetBaseException">
+            <summary>Sets the Stub of Exception.GetBaseException(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.GetBaseException01">
+            <summary>Sets the stub of Exception.GetBaseException(Exception this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>Sets the Stub of SupportedRuntimeMissingException.GetObjectData(SupportedRuntimeMissingException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.GetObjectDataSerializationInfoStreamingContext">
+            <summary>Sets the stub of SupportedRuntimeMissingException.GetObjectData(SupportedRuntimeMissingException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.HelpLink">
+            <summary>Sets the stub of Exception.get_HelpLink(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.HelpLinkGet">
+            <summary>Sets the stub of Exception.get_HelpLink(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.HelpLinkSetString">
+            <summary>Sets the stub of Exception.set_HelpLink(Exception this, String value)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.InitializeStub">
+            <summary>Initializes a new instance of type StubSupportedRuntimeMissingException</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.InstanceBehavior">
+            <summary>Gets or sets the instance behavior.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.InstanceObserver">
+            <summary>Gets or sets the instance observer.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.Message">
+            <summary>Sets the stub of Exception.get_Message(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.MessageGet">
+            <summary>Sets the stub of Exception.get_Message(Exception this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.Source">
+            <summary>Sets the stub of Exception.get_Source(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.SourceGet">
+            <summary>Sets the stub of Exception.get_Source(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.SourceSetString">
+            <summary>Sets the stub of Exception.set_Source(Exception this, String value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.StackTrace">
+            <summary>Sets the stub of Exception.get_StackTrace(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.StackTraceGet">
+            <summary>Sets the stub of Exception.get_StackTrace(Exception this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.ToString">
+            <summary>Sets the Stub of Exception.ToString(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubSupportedRuntimeMissingException.ToString01">
+            <summary>Sets the stub of Exception.ToString(Exception this)</summary>
+        </member>
+        <member name="T:System.Deployment.Application.Fakes.StubTrustNotGrantedException">
+            <summary>Stub type of System.Deployment.Application.TrustNotGrantedException</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubTrustNotGrantedException.#ctor">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubTrustNotGrantedException.#ctor(System.String)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubTrustNotGrantedException.#ctor(System.String,System.Exception)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubTrustNotGrantedException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubTrustNotGrantedException.AttachBackingFieldToHelpLink">
+            <summary>Attaches delegates to emulate StubTrustNotGrantedException.HelpLink as a property with a backing field.</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubTrustNotGrantedException.AttachBackingFieldToSource">
+            <summary>Attaches delegates to emulate StubTrustNotGrantedException.Source as a property with a backing field.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubTrustNotGrantedException.CallBase">
+            <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubTrustNotGrantedException.Data">
+            <summary>Sets the stub of Exception.get_Data(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubTrustNotGrantedException.DataGet">
+            <summary>Sets the stub of Exception.get_Data(Exception this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubTrustNotGrantedException.GetBaseException">
+            <summary>Sets the Stub of Exception.GetBaseException(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubTrustNotGrantedException.GetBaseException01">
+            <summary>Sets the stub of Exception.GetBaseException(Exception this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubTrustNotGrantedException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>Sets the Stub of DeploymentException.GetObjectData(DeploymentException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubTrustNotGrantedException.GetObjectDataSerializationInfoStreamingContext">
+            <summary>Sets the stub of DeploymentException.GetObjectData(DeploymentException this, SerializationInfo info, StreamingContext context)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubTrustNotGrantedException.HelpLink">
+            <summary>Sets the stub of Exception.get_HelpLink(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubTrustNotGrantedException.HelpLinkGet">
+            <summary>Sets the stub of Exception.get_HelpLink(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubTrustNotGrantedException.HelpLinkSetString">
+            <summary>Sets the stub of Exception.set_HelpLink(Exception this, String value)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubTrustNotGrantedException.InitializeStub">
+            <summary>Initializes a new instance of type StubTrustNotGrantedException</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubTrustNotGrantedException.InstanceBehavior">
+            <summary>Gets or sets the instance behavior.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubTrustNotGrantedException.InstanceObserver">
+            <summary>Gets or sets the instance observer.</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubTrustNotGrantedException.Message">
+            <summary>Sets the stub of Exception.get_Message(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubTrustNotGrantedException.MessageGet">
+            <summary>Sets the stub of Exception.get_Message(Exception this)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubTrustNotGrantedException.Source">
+            <summary>Sets the stub of Exception.get_Source(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubTrustNotGrantedException.SourceGet">
+            <summary>Sets the stub of Exception.get_Source(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubTrustNotGrantedException.SourceSetString">
+            <summary>Sets the stub of Exception.set_Source(Exception this, String value)</summary>
+        </member>
+        <member name="P:System.Deployment.Application.Fakes.StubTrustNotGrantedException.StackTrace">
+            <summary>Sets the stub of Exception.get_StackTrace(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubTrustNotGrantedException.StackTraceGet">
+            <summary>Sets the stub of Exception.get_StackTrace(Exception this)</summary>
+        </member>
+        <member name="M:System.Deployment.Application.Fakes.StubTrustNotGrantedException.ToString">
+            <summary>Sets the Stub of Exception.ToString(Exception this)</summary>
+        </member>
+        <member name="F:System.Deployment.Application.Fakes.StubTrustNotGrantedException.ToString01">
+            <summary>Sets the stub of Exception.ToString(Exception this)</summary>
+        </member>
+        <member name="T:System.Deployment.Internal.CodeSigning.Fakes.ShimRSAPKCS1SHA256SignatureDescription">
+            <summary>Shim type of System.Deployment.Internal.CodeSigning.RSAPKCS1SHA256SignatureDescription</summary>
+        </member>
+        <member name="M:System.Deployment.Internal.CodeSigning.Fakes.ShimRSAPKCS1SHA256SignatureDescription.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:System.Deployment.Internal.CodeSigning.Fakes.ShimRSAPKCS1SHA256SignatureDescription.#ctor(System.Deployment.Internal.CodeSigning.RSAPKCS1SHA256SignatureDescription)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="T:System.Deployment.Internal.CodeSigning.Fakes.ShimRSAPKCS1SHA256SignatureDescription.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:System.Deployment.Internal.CodeSigning.Fakes.ShimRSAPKCS1SHA256SignatureDescription.AllInstances.CreateDeformatterAsymmetricAlgorithm">
+            <summary>Sets the Shim of RSAPKCS1SHA256SignatureDescription.CreateDeformatter(RSAPKCS1SHA256SignatureDescription this, AsymmetricAlgorithm key)</summary>
+        </member>
+        <member name="P:System.Deployment.Internal.CodeSigning.Fakes.ShimRSAPKCS1SHA256SignatureDescription.AllInstances.CreateFormatterAsymmetricAlgorithm">
+            <summary>Sets the Shim of RSAPKCS1SHA256SignatureDescription.CreateFormatter(RSAPKCS1SHA256SignatureDescription this, AsymmetricAlgorithm key)</summary>
+        </member>
+        <member name="M:System.Deployment.Internal.CodeSigning.Fakes.ShimRSAPKCS1SHA256SignatureDescription.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:System.Deployment.Internal.CodeSigning.Fakes.ShimRSAPKCS1SHA256SignatureDescription.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Internal.CodeSigning.Fakes.ShimRSAPKCS1SHA256SignatureDescription.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:System.Deployment.Internal.CodeSigning.Fakes.ShimRSAPKCS1SHA256SignatureDescription.Constructor">
+            <summary>Sets the Shim of RSAPKCS1SHA256SignatureDescription.RSAPKCS1SHA256SignatureDescription(RSAPKCS1SHA256SignatureDescription this)</summary>
+        </member>
+        <member name="P:System.Deployment.Internal.CodeSigning.Fakes.ShimRSAPKCS1SHA256SignatureDescription.CreateDeformatterAsymmetricAlgorithm">
+            <summary>Sets the Shim of RSAPKCS1SHA256SignatureDescription.CreateDeformatter(RSAPKCS1SHA256SignatureDescription this, AsymmetricAlgorithm key)</summary>
+        </member>
+        <member name="P:System.Deployment.Internal.CodeSigning.Fakes.ShimRSAPKCS1SHA256SignatureDescription.CreateFormatterAsymmetricAlgorithm">
+            <summary>Sets the Shim of RSAPKCS1SHA256SignatureDescription.CreateFormatter(RSAPKCS1SHA256SignatureDescription this, AsymmetricAlgorithm key)</summary>
+        </member>
+    </members>
+</doc>

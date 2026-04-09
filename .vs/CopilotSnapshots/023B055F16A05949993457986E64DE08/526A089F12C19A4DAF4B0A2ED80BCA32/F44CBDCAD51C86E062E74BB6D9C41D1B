@@ -1,0 +1,217 @@
+﻿using LOGIN.Data;
+using LOGIN.Models;
+using System;
+using System.Collections.Generic;
+using System.Data;
+using System.Drawing;
+using System.IO;
+using System.Linq;
+using System.Windows.Forms;
+using LOGIN.UI;
+
+namespace LOGIN
+{
+    public partial class StatisticsManager : Form
+    {
+        readonly string SalesFilePath;
+
+        public StatisticsManager()
+        {
+            InitializeComponent();
+
+            this.btnGenerate.Click += BtnGenerate_Click;
+            this.btnExportCsv.Click += BtnExportCsv_Click;
+
+            if (this.cbPeriodType.Items.Count > 0) this.cbPeriodType.SelectedIndex = 0;
+            if (this.cbGroupBy.Items.Count > 0) this.cbGroupBy.SelectedIndex = 0;
+            if (this.cbCategory.Items.Count > 0) this.cbCategory.SelectedIndex = 0;
+            this.dtFrom.Value = DateTime.Today.AddMonths(-1);
+            this.dtTo.Value = DateTime.Today;
+
+            var appData = Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData);
+            SalesFilePath = Path.Combine(appData, "CafeApp", "sales.csv");
+
+            // ensure date pickers are initialized by designer; adjust initial values if needed
+            this.dtFrom.Format = DateTimePickerFormat.Custom;
+            this.dtFrom.CustomFormat = "yyyy-MM-dd";
+            this.dtTo.Format = DateTimePickerFormat.Custom;
+            this.dtTo.CustomFormat = "yyyy-MM-dd";
+
+            // wire existing button/grid if not already
+            this.btnGenerate.Click -= BtnGenerate_Click;
+            this.btnGenerate.Click += BtnGenerate_Click;
+            this.btnExportCsv.Click -= BtnExportCsv_Click;
+            this.btnExportCsv.Click += BtnExportCsv_Click;
+        }
+
+        private void BtnGenerate_Click(object sender, EventArgs e)
+        {
+            var from = dtFrom.Value.Date;
+            var to = dtTo.Value.Date.AddDays(1).AddTicks(-1);
+
+            var selCat = (cbCategory.SelectedItem as string) ?? "Tất cả";
+            var nameFilter = (txtMenuName.Text ?? string.Empty).Trim();
+
+            DataTable table;
+            var groupBy = (cbGroupBy.SelectedItem as string) ?? "Theo tên món";
+
+            if (string.Equals(groupBy, "Theo tên món", StringComparison.OrdinalIgnoreCase))
+            {
+                table = SalesDataProvider.GetRevenueByItem(from, to);
+                if (!string.Equals(selCat, "Tất cả", StringComparison.OrdinalIgnoreCase))
+                {
+                    if (table.Columns.Contains("Category"))
+                    {
+                        var filtered = table.AsEnumerable()
+                            .Where(r => string.Equals(r.Field<string>("Category"), selCat, StringComparison.OrdinalIgnoreCase))
+                            .CopyToDataTableOrEmpty();
+                        table = filtered;
+                    }
+                }
+            }
+            else
+            {
+                table = SalesDataProvider.GetRevenueByCategory(from, to);
+                if (!string.Equals(selCat, "Tất cả", StringComparison.OrdinalIgnoreCase))
+                {
+                    var filtered = table.AsEnumerable()
+                        .Where(r => string.Equals(r.Field<string>("Category"), selCat, StringComparison.OrdinalIgnoreCase))
+                        .CopyToDataTableOrEmpty();
+                    table = filtered;
+                }
+            }
+
+            if (!string.IsNullOrEmpty(nameFilter) && table.Columns.Contains("MenuName"))
+            {
+                var filtered = table.AsEnumerable()
+                    .Where(r => r.Field<string>("MenuName").IndexOf(nameFilter, StringComparison.OrdinalIgnoreCase) >= 0)
+                    .CopyToDataTableOrEmpty();
+                table = filtered;
+            }
+
+            dgvStats.DataSource = table;
+
+            if (dgvStats.Columns.Count >= 3)
+            {
+                dgvStats.Columns[0].Width = Math.Min(320, dgvStats.Width / 2);
+                dgvStats.Columns[1].Width = 120;
+                dgvStats.Columns[2].Width = 200;
+            }
+
+            var total = SalesDataProvider.GetTotalRevenue(from, to);
+            MessageBox.Show($"Tổng doanh thu ({from:yyyy-MM-dd} → {to:yyyy-MM-dd}): {total.ToString("N0")} đ", "Tổng doanh thu", MessageBoxButtons.OK, MessageBoxIcon.Information);
+        }
+
+        private void BtnExportCsv_Click(object sender, EventArgs e)
+        {
+            if (dgvStats.DataSource == null)
+            {
+                MessageBox.Show("Chưa có dữ liệu để xuất.", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
+
+            using (SaveFileDialog sfd = new SaveFileDialog())
+            {
+                sfd.Filter = "CSV|*.csv";
+                sfd.FileName = "thongke.csv";
+                if (sfd.ShowDialog(this) != DialogResult.OK) return;
+
+                try
+                {
+                    var sb = new System.Text.StringBuilder();
+                    var headers = dgvStats.Columns.Cast<DataGridViewColumn>().Select(c => c.HeaderText);
+                    sb.AppendLine(string.Join(",", headers));
+
+                    foreach (DataGridViewRow row in dgvStats.Rows)
+                    {
+                        if (row.IsNewRow) continue;
+                        var cells = row.Cells.Cast<DataGridViewCell>().Select(c => "\"" + (c.Value?.ToString()?.Replace("\"", "\"\"") ?? "") + "\"");
+                        sb.AppendLine(string.Join(",", cells));
+                    }
+
+                    System.IO.File.WriteAllText(sfd.FileName, sb.ToString());
+                    MessageBox.Show("Xuất CSV thành công.", "OK", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Lỗi khi xuất CSV: " + ex.Message, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+            }
+        }
+    }
+
+    static class DataTableExtensions
+    {
+        public static DataTable CopyToDataTableOrEmpty(this IEnumerable<DataRow> rows)
+        {
+            if (rows == null) return new DataTable();
+            var list = rows.ToList();
+            if (!list.Any()) return new DataTable();
+            return list.CopyToDataTable();
+        }
+    }
+
+    static class SalesDataProvider
+    {
+        static readonly string SalesFile = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "CafeApp", "sales.csv");
+
+        public static DataTable GetRevenueByItem(DateTime from, DateTime to)
+        {
+            var sales = Parsers.ReadSalesFile(SalesFile);
+            var q = sales.Where(s => s.Date >= from && s.Date <= to)
+                         .GroupBy(s => s.MenuName)
+                         .Select(g => new { MenuName = g.Key, Quantity = g.Sum(x => x.Quantity), Revenue = g.Sum(x => x.Total), Category = g.FirstOrDefault()?.Category })
+                         .OrderByDescending(x => x.Revenue);
+
+            var table = new DataTable();
+            table.Columns.Add("MenuName", typeof(string));
+            table.Columns.Add("Quantity", typeof(long));
+            table.Columns.Add("Revenue", typeof(decimal));
+            table.Columns.Add("Category", typeof(string));
+
+            foreach (var it in q)
+            {
+                var row = table.NewRow();
+                row["MenuName"] = it.MenuName;
+                row["Quantity"] = it.Quantity;
+                row["Revenue"] = it.Revenue;
+                row["Category"] = it.Category ?? "Khác";
+                table.Rows.Add(row);
+            }
+
+            return table;
+        }
+
+        public static DataTable GetRevenueByCategory(DateTime from, DateTime to)
+        {
+            var sales = Parsers.ReadSalesFile(SalesFile);
+            var q = sales.Where(s => s.Date >= from && s.Date <= to)
+                         .GroupBy(s => s.Category ?? "Khác")
+                         .Select(g => new { Category = g.Key, Quantity = g.Sum(x => x.Quantity), Revenue = g.Sum(x => x.Total) })
+                         .OrderByDescending(x => x.Revenue);
+
+            var table = new DataTable();
+            table.Columns.Add("Category", typeof(string));
+            table.Columns.Add("Quantity", typeof(long));
+            table.Columns.Add("Revenue", typeof(decimal));
+
+            foreach (var it in q)
+            {
+                var row = table.NewRow();
+                row["Category"] = it.Category;
+                row["Quantity"] = it.Quantity;
+                row["Revenue"] = it.Revenue;
+                table.Rows.Add(row);
+            }
+
+            return table;
+        }
+
+        public static decimal GetTotalRevenue(DateTime from, DateTime to)
+        {
+            var sales = Parsers.ReadSalesFile(SalesFile);
+            return sales.Where(s => s.Date >= from && s.Date <= to).Sum(s => s.Total);
+        }
+        // Theme styling is applied in the main constructor above.
+    }
+}
